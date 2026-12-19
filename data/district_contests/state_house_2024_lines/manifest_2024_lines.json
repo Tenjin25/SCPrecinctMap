@@ -2,41 +2,6 @@
   "files": [
     {
       "scope": "state_house",
-      "contest_type": "attorney_general",
-      "year": 2026,
-      "file": "state_house_attorney_general_2026_2024_lines.json",
-      "rows": 124,
-      "major_party_contested": true,
-      "district_lines": "2024_lines"
-    },
-    {
-      "scope": "state_house",
-      "contest_type": "state_house",
-      "year": 2026,
-      "file": "state_house_state_house_2026.json",
-      "rows": 124,
-      "district_lines": "2024_lines"
-    },
-    {
-      "scope": "state_house",
-      "contest_type": "commissioner_agriculture",
-      "year": 2026,
-      "file": "state_house_commissioner_agriculture_2026_2024_lines.json",
-      "rows": 124,
-      "major_party_contested": true,
-      "district_lines": "2024_lines"
-    },
-    {
-      "scope": "state_house",
-      "contest_type": "comptroller_general",
-      "year": 2026,
-      "file": "state_house_comptroller_general_2026_2024_lines.json",
-      "rows": 124,
-      "major_party_contested": true,
-      "district_lines": "2024_lines"
-    },
-    {
-      "scope": "state_house",
       "contest_type": "governor",
       "year": 2026,
       "file": "state_house_governor_2026_2024_lines.json",
@@ -64,9 +29,36 @@
     },
     {
       "scope": "state_house",
+      "contest_type": "attorney_general",
+      "year": 2026,
+      "file": "state_house_attorney_general_2026_2024_lines.json",
+      "rows": 124,
+      "major_party_contested": true,
+      "district_lines": "2024_lines"
+    },
+    {
+      "scope": "state_house",
+      "contest_type": "comptroller_general",
+      "year": 2026,
+      "file": "state_house_comptroller_general_2026_2024_lines.json",
+      "rows": 124,
+      "major_party_contested": true,
+      "district_lines": "2024_lines"
+    },
+    {
+      "scope": "state_house",
       "contest_type": "superintendent",
       "year": 2026,
       "file": "state_house_superintendent_2026_2024_lines.json",
+      "rows": 124,
+      "major_party_contested": true,
+      "district_lines": "2024_lines"
+    },
+    {
+      "scope": "state_house",
+      "contest_type": "commissioner_agriculture",
+      "year": 2026,
+      "file": "state_house_commissioner_agriculture_2026_2024_lines.json",
       "rows": 124,
       "major_party_contested": true,
       "district_lines": "2024_lines"
@@ -78,6 +70,14 @@
       "file": "state_house_us_senate_2026_2024_lines.json",
       "rows": 124,
       "major_party_contested": true,
+      "district_lines": "2024_lines"
+    },
+    {
+      "scope": "state_house",
+      "contest_type": "state_house",
+      "year": 2026,
+      "file": "state_house_state_house_2026.json",
+      "rows": 124,
       "district_lines": "2024_lines"
     },
     {

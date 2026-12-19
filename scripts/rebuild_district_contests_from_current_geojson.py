@@ -449,6 +449,9 @@ def main() -> int:
         for entry in manifest.get("files") or []:
             if selected_years and int(entry.get("year") or 0) not in selected_years:
                 continue
+            # The current 2026 plans use observed certified district ballot shares.
+            if int(entry["year"]) == 2026 and scope_key in ("congressional", "state_house_2024"):
+                continue
             contest = json.loads((contest_dir / entry["file"]).read_text(encoding="utf-8"))
             payload, meta = rebuild_one(contest, weights, scope_key, scope_data["district_file"])
             if not ((payload.get("general") or {}).get("results") or {}):

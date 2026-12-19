@@ -62,9 +62,9 @@
     },
     {
       "year": 2026,
-      "file": "20261103__sc__general__precinct.csv",
-      "sha256": "4336c091daf9fbac722175156c1cd91d2ca217dba36616f553cced010d03e1a7",
-      "rows": 2659
+      "file": "20261103__sc__general__certified.csv",
+      "sha256": "b1cb9ac479ba6b616ef7ab68aca507f145f03dceb4ecc18e0908c10f7d2333f3",
+      "rows": 96957
     }
   ],
   "contests": [
@@ -531,82 +531,82 @@
     {
       "year": 2026,
       "contest_type": "attorney_general",
-      "source_rows": 138,
+      "source_rows": 7488,
       "county_rows": 46,
-      "geographic_precinct_rows": 0,
-      "county_votes": 2012178,
-      "geographic_precinct_votes": 0,
-      "non_geographic_votes": 0
+      "geographic_precinct_rows": 2312,
+      "county_votes": 2026004,
+      "geographic_precinct_votes": 2022526,
+      "non_geographic_votes": 3478
     },
     {
       "year": 2026,
       "contest_type": "commissioner_agriculture",
-      "source_rows": 230,
+      "source_rows": 12480,
       "county_rows": 46,
-      "geographic_precinct_rows": 0,
-      "county_votes": 2008029,
-      "geographic_precinct_votes": 0,
-      "non_geographic_votes": 0
+      "geographic_precinct_rows": 2312,
+      "county_votes": 2021785,
+      "geographic_precinct_votes": 2018302,
+      "non_geographic_votes": 3483
     },
     {
       "year": 2026,
       "contest_type": "comptroller_general",
-      "source_rows": 138,
+      "source_rows": 7488,
       "county_rows": 46,
-      "geographic_precinct_rows": 0,
-      "county_votes": 2001187,
-      "geographic_precinct_votes": 0,
-      "non_geographic_votes": 0
+      "geographic_precinct_rows": 2312,
+      "county_votes": 2014944,
+      "geographic_precinct_votes": 2011480,
+      "non_geographic_votes": 3464
     },
     {
       "year": 2026,
       "contest_type": "governor",
-      "source_rows": 230,
+      "source_rows": 12480,
       "county_rows": 46,
-      "geographic_precinct_rows": 0,
-      "county_votes": 2024351,
-      "geographic_precinct_votes": 0,
-      "non_geographic_votes": 0
+      "geographic_precinct_rows": 2312,
+      "county_votes": 2038214,
+      "geographic_precinct_votes": 2034708,
+      "non_geographic_votes": 3506
     },
     {
       "year": 2026,
       "contest_type": "secretary_of_state",
-      "source_rows": 138,
+      "source_rows": 7488,
       "county_rows": 46,
-      "geographic_precinct_rows": 0,
-      "county_votes": 2013567,
-      "geographic_precinct_votes": 0,
-      "non_geographic_votes": 0
+      "geographic_precinct_rows": 2312,
+      "county_votes": 2027390,
+      "geographic_precinct_votes": 2023898,
+      "non_geographic_votes": 3492
     },
     {
       "year": 2026,
       "contest_type": "state_treasurer",
-      "source_rows": 138,
+      "source_rows": 7488,
       "county_rows": 46,
-      "geographic_precinct_rows": 0,
-      "county_votes": 2010096,
-      "geographic_precinct_votes": 0,
-      "non_geographic_votes": 0
+      "geographic_precinct_rows": 2312,
+      "county_votes": 2023902,
+      "geographic_precinct_votes": 2020427,
+      "non_geographic_votes": 3475
     },
     {
       "year": 2026,
       "contest_type": "superintendent",
-      "source_rows": 184,
+      "source_rows": 9984,
       "county_rows": 46,
-      "geographic_precinct_rows": 0,
-      "county_votes": 2012491,
-      "geographic_precinct_votes": 0,
-      "non_geographic_votes": 0
+      "geographic_precinct_rows": 2312,
+      "county_votes": 2026279,
+      "geographic_precinct_votes": 2022799,
+      "non_geographic_votes": 3480
     },
     {
       "year": 2026,
       "contest_type": "us_senate",
-      "source_rows": 230,
+      "source_rows": 12480,
       "county_rows": 46,
-      "geographic_precinct_rows": 0,
-      "county_votes": 2027590,
-      "geographic_precinct_votes": 0,
-      "non_geographic_votes": 0
+      "geographic_precinct_rows": 2312,
+      "county_votes": 2041487,
+      "geographic_precinct_votes": 2037977,
+      "non_geographic_votes": 3510
     }
   ]
 }

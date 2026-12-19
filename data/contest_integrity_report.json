@@ -1,16 +1,18 @@
 {
   "summary": {
-    "source_files": 10,
-    "contest_files": 46,
+    "source_files": 11,
+    "contest_files": 54,
     "district_files": 230,
     "district_crosswalk_scopes": 4,
     "errors": 0,
-    "warnings": 46,
+    "warnings": 54,
     "district_conservation_failures": 0,
     "district_statewide_total_failures": 0,
     "district_statewide_total_checks": 0,
     "district_component_checks": 0,
     "district_component_failures": 0,
+    "ballot_aggregation_checks": 16,
+    "ballot_aggregation_failures": 0,
     "snapshot_calibrations": 188,
     "snapshot_calibration_failures": 0,
     "snapshot_comparisons": 221,
@@ -18,6 +20,14 @@
   },
   "errors": [],
   "warnings": [
+    "governor_2026.json: 2 unmatched current rows / 2082 votes",
+    "us_senate_2026.json: 2 unmatched current rows / 2090 votes",
+    "attorney_general_2026.json: 2 unmatched current rows / 2072 votes",
+    "secretary_of_state_2026.json: 2 unmatched current rows / 2066 votes",
+    "superintendent_2026.json: 2 unmatched current rows / 2075 votes",
+    "state_treasurer_2026.json: 2 unmatched current rows / 2068 votes",
+    "comptroller_general_2026.json: 2 unmatched current rows / 2067 votes",
+    "commissioner_agriculture_2026.json: 2 unmatched current rows / 2077 votes",
     "president_2024.json: 1 unmatched current rows / 2362 votes",
     "governor_2022.json: 4 unmatched current rows / 4174 votes",
     "us_senate_2022.json: 4 unmatched current rows / 4170 votes",
@@ -92,6 +102,190 @@
     }
   ],
   "contests": [
+    {
+      "year": 2026,
+      "contest_type": "governor",
+      "file": "governor_2026.json",
+      "base_rows": 2358,
+      "current_rows": 2358,
+      "duplicate_base_keys": 0,
+      "duplicate_current_keys": 0,
+      "calculation_errors": 0,
+      "source_delta": {
+        "county_votes": 0,
+        "geographic_precinct_votes": 0
+      },
+      "current_crosswalk_conservation_delta": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0
+      },
+      "unmatched_current_precinct_rows": 2,
+      "unmatched_current_precinct_votes": 2082,
+      "source_exact_2024_vote_drifts": 0
+    },
+    {
+      "year": 2026,
+      "contest_type": "us_senate",
+      "file": "us_senate_2026.json",
+      "base_rows": 2358,
+      "current_rows": 2358,
+      "duplicate_base_keys": 0,
+      "duplicate_current_keys": 0,
+      "calculation_errors": 0,
+      "source_delta": {
+        "county_votes": 0,
+        "geographic_precinct_votes": 0
+      },
+      "current_crosswalk_conservation_delta": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0
+      },
+      "unmatched_current_precinct_rows": 2,
+      "unmatched_current_precinct_votes": 2090,
+      "source_exact_2024_vote_drifts": 0
+    },
+    {
+      "year": 2026,
+      "contest_type": "attorney_general",
+      "file": "attorney_general_2026.json",
+      "base_rows": 2358,
+      "current_rows": 2358,
+      "duplicate_base_keys": 0,
+      "duplicate_current_keys": 0,
+      "calculation_errors": 0,
+      "source_delta": {
+        "county_votes": 0,
+        "geographic_precinct_votes": 0
+      },
+      "current_crosswalk_conservation_delta": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0
+      },
+      "unmatched_current_precinct_rows": 2,
+      "unmatched_current_precinct_votes": 2072,
+      "source_exact_2024_vote_drifts": 0
+    },
+    {
+      "year": 2026,
+      "contest_type": "secretary_of_state",
+      "file": "secretary_of_state_2026.json",
+      "base_rows": 2358,
+      "current_rows": 2358,
+      "duplicate_base_keys": 0,
+      "duplicate_current_keys": 0,
+      "calculation_errors": 0,
+      "source_delta": {
+        "county_votes": 0,
+        "geographic_precinct_votes": 0
+      },
+      "current_crosswalk_conservation_delta": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0
+      },
+      "unmatched_current_precinct_rows": 2,
+      "unmatched_current_precinct_votes": 2066,
+      "source_exact_2024_vote_drifts": 0
+    },
+    {
+      "year": 2026,
+      "contest_type": "superintendent",
+      "file": "superintendent_2026.json",
+      "base_rows": 2358,
+      "current_rows": 2358,
+      "duplicate_base_keys": 0,
+      "duplicate_current_keys": 0,
+      "calculation_errors": 0,
+      "source_delta": {
+        "county_votes": 0,
+        "geographic_precinct_votes": 0
+      },
+      "current_crosswalk_conservation_delta": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0
+      },
+      "unmatched_current_precinct_rows": 2,
+      "unmatched_current_precinct_votes": 2075,
+      "source_exact_2024_vote_drifts": 0
+    },
+    {
+      "year": 2026,
+      "contest_type": "state_treasurer",
+      "file": "state_treasurer_2026.json",
+      "base_rows": 2358,
+      "current_rows": 2358,
+      "duplicate_base_keys": 0,
+      "duplicate_current_keys": 0,
+      "calculation_errors": 0,
+      "source_delta": {
+        "county_votes": 0,
+        "geographic_precinct_votes": 0
+      },
+      "current_crosswalk_conservation_delta": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0
+      },
+      "unmatched_current_precinct_rows": 2,
+      "unmatched_current_precinct_votes": 2068,
+      "source_exact_2024_vote_drifts": 0
+    },
+    {
+      "year": 2026,
+      "contest_type": "comptroller_general",
+      "file": "comptroller_general_2026.json",
+      "base_rows": 2358,
+      "current_rows": 2358,
+      "duplicate_base_keys": 0,
+      "duplicate_current_keys": 0,
+      "calculation_errors": 0,
+      "source_delta": {
+        "county_votes": 0,
+        "geographic_precinct_votes": 0
+      },
+      "current_crosswalk_conservation_delta": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0
+      },
+      "unmatched_current_precinct_rows": 2,
+      "unmatched_current_precinct_votes": 2067,
+      "source_exact_2024_vote_drifts": 0
+    },
+    {
+      "year": 2026,
+      "contest_type": "commissioner_agriculture",
+      "file": "commissioner_agriculture_2026.json",
+      "base_rows": 2358,
+      "current_rows": 2358,
+      "duplicate_base_keys": 0,
+      "duplicate_current_keys": 0,
+      "calculation_errors": 0,
+      "source_delta": {
+        "county_votes": 0,
+        "geographic_precinct_votes": 0
+      },
+      "current_crosswalk_conservation_delta": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0
+      },
+      "unmatched_current_precinct_rows": 2,
+      "unmatched_current_precinct_votes": 2077,
+      "source_exact_2024_vote_drifts": 0
+    },
     {
       "year": 2024,
       "contest_type": "president",

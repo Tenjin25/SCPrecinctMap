@@ -30,7 +30,7 @@ SOURCE_FILES = {
     2020: "openelections-data-sc/2020/20201103__sc__general__precinct.csv",
     2022: "openelections-data-sc/2022/20221108__sc__general__precinct.csv",
     2024: "@repo:data/20241105__sc__general__precinct_complete.csv",
-    2026: "@repo:data/20261103__sc__general__precinct.csv",
+    2026: "@repo:data/2026_precinct_results/20261103__sc__general__certified.csv",
 }
 VOTE_FIELDS = ("dem_votes", "rep_votes", "other_votes")
 

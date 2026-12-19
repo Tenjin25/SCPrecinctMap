@@ -217,6 +217,31 @@ def main() -> int:
         errors.append(f"district statewide totals differ from official county rows: {district_statewide_total_failures}")
     if district_component_failures:
         errors.append(f"district whole/split component failures: {district_component_failures}")
+    ballot_aggregation_checks = 0
+    ballot_aggregation_failures = 0
+    if args.district_root == "data/district_contests":
+        statewide_2026 = {e["contest_type"] for e in base_manifest["files"] if e["year"] == 2026}
+        for scope, directory, manifest_name, expected_count in (
+            ("congressional", district_root, "manifest.json", 7),
+            ("state_house", district_root / "state_house_2024_lines", "manifest_2024_lines.json", 124),
+        ):
+            entries = json.loads((directory / manifest_name).read_text(encoding="utf-8"))["files"]
+            statewide_entries = {e["contest_type"]: e for e in entries
+                                 if e["year"] == 2026 and e.get("scope") == scope and e["contest_type"] in statewide_2026}
+            if set(statewide_entries) != statewide_2026:
+                errors.append(f"Missing 2026 statewide ballot aggregations for {scope}")
+            for contest, entry in statewide_entries.items():
+                ballot_aggregation_checks += 1
+                source = json.loads((base_dir / f"{contest}_2026.json").read_text(encoding="utf-8"))
+                expected = totals(source["rows"], False)
+                payload = json.loads((directory / entry["file"]).read_text(encoding="utf-8"))
+                results = payload["general"]["results"]
+                actual = {field: sum(row[field] for row in results.values()) for field in FIELDS}
+                if (set(results) != {str(n) for n in range(1, expected_count + 1)} or actual != expected
+                        or payload["meta"].get("assignment_method") != "2026_district_contest_ballot_vote_shares"
+                        or any(payload["meta"].get("conservation_delta", {}).values())):
+                    ballot_aggregation_failures += 1
+                    errors.append(f"2026 ballot aggregation failed: {scope} {contest}")
     snapshot_calibrations = [row for row in district_files if row.get("calibration_target_file")]
     snapshot_comparisons = [row for row in district_files if row.get("snapshot_comparison_target_file")]
     skipped_snapshot_calibrations = [
@@ -254,6 +279,8 @@ def main() -> int:
             "district_statewide_total_checks": district_statewide_total_checks,
             "district_component_checks": district_component_checks,
             "district_component_failures": district_component_failures,
+            "ballot_aggregation_checks": ballot_aggregation_checks,
+            "ballot_aggregation_failures": ballot_aggregation_failures,
             "snapshot_calibrations": len(snapshot_calibrations),
             "snapshot_calibration_failures": snapshot_calibration_failures,
             "snapshot_comparisons": len(snapshot_comparisons),

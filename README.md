@@ -7,6 +7,14 @@ Its user experience is intentionally inspired by the NC Election Atlas UI, then 
 
 Live site: https://tenjin25.github.io/SCPrecinctMap/
 
+## Certified 2026 statewide results
+
+The eight statewide contests use the [official November 10 county report](https://www.enr-scvotes.org/SC/127300/web.345435/#/summary), certified November 11, and the corresponding [2026 precinct exports](https://elections.scpol.info/2026/). Each precinct export reconciles to the official county totals for every candidate.
+
+The congressional and 2024-line State House aggregations use the 2026 district contest exports to identify the districts where each precinct's voters cast ballots. Votes in split precincts are allocated by observed district contest vote shares, with integer rounding that conserves each statewide candidate-party total. County-level voting categories without any district contest votes are allocated using observed county party shares. District allocations are estimates where any such split is necessary.
+
+Rebuild these results with `python scripts/import_2026_certified_results.py`. The script validates the saved source files and registers the 2026 statewide, congressional, and State House slices in the app's manifests. The general integrity audit also checks all 16 statewide-to-district slices against the certified statewide totals.
+
 ## Current Build and Integrity Status
 
 The live app is a static deployment: `index.html` loads committed JSON, GeoJSON, and CSV assets directly from the repository. There is no backend or deployment-time data build.

@@ -116,7 +116,7 @@ ELECTION_FILES = {
                      '20241105__sc__general__precinct.csv'),
         os.path.join(DATA_OUT, '20241105__sc__general__precinct.csv'),
     ),
-    2026: os.path.join(DATA_OUT, '20261103__sc__general__precinct.csv'),
+    2026: os.path.join(DATA_OUT, '2026_precinct_results', '20261103__sc__general__certified.csv'),
 }
 
 # Local override: if you generated an OpenElections-style precinct file from ELSTATS,

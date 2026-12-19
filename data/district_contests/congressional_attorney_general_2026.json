@@ -1,1 +1,116 @@
-{"general":{"results":{"3":{"dem_votes":89882,"rep_votes":171030,"other_votes":160,"total_votes":261072,"dem_candidate":"Richard Hricik","rep_candidate":"David Stumbo","margin":81148,"margin_pct":31.0826,"winner":"R","color":"#a50f15"},"2":{"dem_votes":137696,"rep_votes":139981,"other_votes":184,"total_votes":277861,"dem_candidate":"Richard Hricik","rep_candidate":"David Stumbo","margin":2285,"margin_pct":0.8224,"winner":"R","color":"#fcbba1"},"6":{"dem_votes":175454,"rep_votes":84039,"other_votes":148,"total_votes":259641,"dem_candidate":"Richard Hricik","rep_candidate":"David Stumbo","margin":-91415,"margin_pct":-35.2082,"winner":"D","color":"#2171b5"},"1":{"dem_votes":149076,"rep_votes":158062,"other_votes":155,"total_votes":307293,"dem_candidate":"Richard Hricik","rep_candidate":"David Stumbo","margin":8986,"margin_pct":2.9242,"winner":"R","color":"#fcbba1"},"5":{"dem_votes":125407,"rep_votes":143194,"other_votes":153,"total_votes":268754,"dem_candidate":"Richard Hricik","rep_candidate":"David Stumbo","margin":17787,"margin_pct":6.6183,"winner":"R","color":"#fc8a6a"},"7":{"dem_votes":119883,"rep_votes":162611,"other_votes":120,"total_votes":282614,"dem_candidate":"Richard Hricik","rep_candidate":"David Stumbo","margin":42728,"margin_pct":15.1189,"winner":"R","color":"#ef3b2c"},"4":{"dem_votes":118829,"rep_votes":142747,"other_votes":159,"total_votes":261735,"dem_candidate":"Richard Hricik","rep_candidate":"David Stumbo","margin":23918,"margin_pct":9.1383,"winner":"R","color":"#fc8a6a"}}},"meta":{"match_coverage_pct":95.1401,"precinct_rows_total":2284,"precinct_rows_matched":2173,"precinct_rows_block_weighted":0,"precinct_rows_county_share_fallback":0,"precinct_votes_county_share_fallback":0.0}}
+{
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 156390,
+        "rep_votes": 167474,
+        "other_votes": 170,
+        "total_votes": 324034,
+        "dem_candidate": "Richard Hricik",
+        "rep_candidate": "David Stumbo",
+        "margin": 11084,
+        "margin_pct": 3.4206,
+        "winner": "R",
+        "color": "#fcbba1"
+      },
+      "2": {
+        "dem_votes": 147742,
+        "rep_votes": 148066,
+        "other_votes": 192,
+        "total_votes": 296000,
+        "dem_candidate": "Richard Hricik",
+        "rep_candidate": "David Stumbo",
+        "margin": 324,
+        "margin_pct": 0.1095,
+        "winner": "R",
+        "color": "#fcbba1"
+      },
+      "3": {
+        "dem_votes": 94133,
+        "rep_votes": 178403,
+        "other_votes": 164,
+        "total_votes": 272700,
+        "dem_candidate": "Richard Hricik",
+        "rep_candidate": "David Stumbo",
+        "margin": 84270,
+        "margin_pct": 30.9021,
+        "winner": "R",
+        "color": "#a50f15"
+      },
+      "4": {
+        "dem_votes": 128915,
+        "rep_votes": 154224,
+        "other_votes": 175,
+        "total_votes": 283314,
+        "dem_candidate": "Richard Hricik",
+        "rep_candidate": "David Stumbo",
+        "margin": 25309,
+        "margin_pct": 8.9332,
+        "winner": "R",
+        "color": "#fc8a6a"
+      },
+      "5": {
+        "dem_votes": 132277,
+        "rep_votes": 153870,
+        "other_votes": 163,
+        "total_votes": 286310,
+        "dem_candidate": "Richard Hricik",
+        "rep_candidate": "David Stumbo",
+        "margin": 21593,
+        "margin_pct": 7.5418,
+        "winner": "R",
+        "color": "#fc8a6a"
+      },
+      "6": {
+        "dem_votes": 176629,
+        "rep_votes": 83928,
+        "other_votes": 147,
+        "total_votes": 260704,
+        "dem_candidate": "Richard Hricik",
+        "rep_candidate": "David Stumbo",
+        "margin": -92701,
+        "margin_pct": -35.558,
+        "winner": "D",
+        "color": "#2171b5"
+      },
+      "7": {
+        "dem_votes": 129094,
+        "rep_votes": 173724,
+        "other_votes": 124,
+        "total_votes": 302942,
+        "dem_candidate": "Richard Hricik",
+        "rep_candidate": "David Stumbo",
+        "margin": 44630,
+        "margin_pct": 14.7322,
+        "winner": "R",
+        "color": "#ef3b2c"
+      }
+    }
+  },
+  "meta": {
+    "assignment_method": "2026_district_contest_ballot_vote_shares",
+    "source_status": "certified",
+    "source_updated": "2026-11-10",
+    "source_url": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary",
+    "precinct_source_url": "https://elections.scpol.info/2026/",
+    "match_coverage_pct": 100.0,
+    "geographic_precinct_match_coverage_pct": 100.0,
+    "geographic_precincts_split": 15,
+    "geographic_split_votes": 16422,
+    "non_geographic_rows_split": 17,
+    "non_geographic_split_votes": 1455,
+    "non_geographic_rows_county_party_fallback": 0,
+    "non_geographic_votes_county_party_fallback": 0,
+    "canonical_statewide_totals": {
+      "dem_votes": 965180,
+      "rep_votes": 1059689,
+      "other_votes": 1135
+    },
+    "conservation_delta": {
+      "dem_votes": 0,
+      "rep_votes": 0,
+      "other_votes": 0
+    },
+    "district_lines_file": "data/tileset/sc_cd118_tileset.geojson"
+  }
+}
