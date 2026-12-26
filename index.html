@@ -10831,7 +10831,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-12-21-election-margin-palette-json-palette-v1';
+    const DATA_CACHE_BUSTER = '2026-12-26-state-house-flips-v1';
     const APP_BUILD_ID = '2026-11-05-legislative-click-zoom-v5';
 
     function withCacheBuster(path) {
@@ -12496,7 +12496,7 @@ document.addEventListener('DOMContentLoaded', function() {
         out.push(`${baseDir}/${key}_2024_lines.json`);
       }
       if (baseDir) out.push(`${baseDir}/${key}.json`);
-      if (ly === 2024 && scope === 'state_house' && (contestType !== 'state_house' || y === 2024) && genericDir && genericDir !== baseDir) {
+      if (ly === 2024 && scope === 'state_house' && (contestType !== 'state_house' || y === 2024 || y === 2026) && genericDir && genericDir !== baseDir) {
         out.push(`${genericDir}/${key}.json`);
       }
 
@@ -27840,10 +27840,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const prevResults = prevCached?.prevNode?.general?.results || null;
         if (prevResults) {
           const prevRow = prevResults[String(districtNum)] || prevResults[String(Number(districtNum))] || null;
-          if (prevRow && hasCompetitiveMajorPartyDistrictRow(prevRow)) {
-            const prevSignedRaw = Number(prevRow.margin_pct);
-            if (Number.isFinite(prevSignedRaw)) prevSignedForFlip = prevSignedRaw;
-          }
+          prevSignedForFlip = districtComparisonMargin(prevRow, contestType);
         }
       } catch (_) {}
       const pinnedShell = !!(tooltipPinned || (forceTooltip && isTouchInteractionMode()));
@@ -27858,7 +27855,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const marginCall = winnerMarginCall(repVotes, demVotes, totalVotes, repCandidate, demCandidate, signedMarginPct);
       let shiftDelta = NaN;
       let shiftClass = 'tie';
-      if (currentVizMode === 'shift' && Number.isFinite(Number(prevSignedForFlip)) && prevYearForFlip) {
+      if (currentVizMode === 'shift' && prevSignedForFlip !== null && Number.isFinite(prevSignedForFlip) && prevYearForFlip) {
         shiftDelta = Number(signedMarginPct) - Number(prevSignedForFlip);
         shiftClass = Math.abs(shiftDelta) < 0.01 ? 'tie' : (shiftDelta > 0 ? 'rep' : 'dem');
       }
@@ -32949,7 +32946,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 const house2024 = files.filter(e => {
                   const scope = String(e?.scope || '').trim();
                   const contestType = String(e?.contest_type || '').trim();
-                  return scope === 'state_house' && contestType === 'state_house' && Number(e?.year) === 2024;
+                  return scope === 'state_house' && contestType === 'state_house' && [2024, 2026].includes(Number(e?.year));
                 });
                 const filtered = files.filter(e => (e?.scope || '').toString().trim() !== 'state_house');
                 files = filtered.concat(shFiles, house2024);
@@ -33583,6 +33580,17 @@ document.addEventListener('DOMContentLoaded', function() {
       return demVotes > 0 && repVotes > 0 && (sawDemCandidate || sawRepCandidate);
     }
 
+    function districtComparisonMargin(row, contestType) {
+      if (!row || typeof row !== 'object') return null;
+      if (contestType !== 'state_house' && !hasCompetitiveMajorPartyDistrictRow(row)) return null;
+      const dem = Number(row.dem_votes) || 0;
+      const rep = Number(row.rep_votes) || 0;
+      const total = Number(row.total_votes) || (dem + rep + (Number(row.other_votes) || 0));
+      if (total <= 0 || dem + rep <= 0) return null;
+      // An uncontested House winner still establishes the party holding the seat.
+      return signedMarginPctFromVotes(dem, rep, total);
+    }
+
     async function getPreviousContestSlice(contestType, year) {
       const y = Number(year);
       const modeledDef = getModeledContestDefinition(contestType, y);
@@ -33822,6 +33830,19 @@ document.addEventListener('DOMContentLoaded', function() {
         const node = await buildModeledBaselineDistrictSliceNode(scope, modeledDef, normalizeDistrictLinesYear(linesYear));
         const results = node?.general?.results || null;
         if (results && Object.keys(results).length) return { year: modeledDef.baseYear, node };
+        return null;
+      }
+      if (scope === 'state_house' && contestType === 'state_house') {
+        // Compare consecutive actual House elections, including uncontested seats.
+        // The 2024 redraw uses the 2022 election only as a seat-control baseline;
+        // it must not become a selectable 2024-lines result slice.
+        const previousYear = y - 2;
+        const previousLines = previousYear === 2022 ? 2022 : linesYear;
+        const node = await tryLoadDistrictSliceStrict(scope, contestType, previousYear, previousLines);
+        const results = node?.general?.results || {};
+        if (Object.values(results).some(row => districtComparisonMargin(row, contestType) !== null)) {
+          return { year: previousYear, node };
+        }
         return null;
       }
       const candidates = (() => {
@@ -35332,10 +35353,8 @@ document.addEventListener('DOMContentLoaded', function() {
               );
             } else if (mode === 'flips') {
               const prevRow = prevResults ? (prevResults[String(districtId)] || prevResults[String(Number(districtId))] || null) : null;
-              const prevSigned = (prevRow && hasCompetitiveMajorPartyDistrictRow(prevRow))
-                ? Number(prevRow.margin_pct || 0)
-                : null;
-              const f = Number.isFinite(Number(prevSigned))
+              const prevSigned = districtComparisonMargin(prevRow, contestType);
+              const f = prevSigned !== null && Number.isFinite(prevSigned)
                 ? flipInfo(prevSigned, signed)
                 : { flipped: false, from: 'T', to: winner };
               color = f.flipped ? colorForFlipMode(f.to) : colorForFlipMode('T');

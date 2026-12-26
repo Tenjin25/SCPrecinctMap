@@ -192,10 +192,12 @@ data/district_contests/
 For the State House election contest itself, the line vintage and election year are strict:
 
 - On 2022 lines, the frontend exposes only `state_house_state_house_2022_2022_lines.json` from the original 2022-lines folder.
-- On 2024 lines, the frontend uses the original root file `data/district_contests/state_house_state_house_2024.json`.
+- On 2024 lines, the frontend uses the original root files `data/district_contests/state_house_state_house_2024.json` and `data/district_contests/state_house_state_house_2026.json`.
 - The frontend must not fall back to a State House election slice for the other line vintage.
 
 Statewide contests can be projected onto both boundary vintages for comparison. The strict matching rule applies specifically to the `state_house` election contest.
+
+House flip comparisons use the immediately preceding election, including seats without both major-party candidates. For 2024, the 2022 election on its original lines supplies the prior seat-control baseline by district number; it is not exposed as a selectable result on 2024 lines. For 2026, the baseline is 2024 on the same lines. Across the 2024 redraw, these comparisons describe changes in seat control, not changes among an identical electorate. Missing prior elections remain unavailable rather than falling back to older cycles.
 
 The 2024 presidential projections use separate committed calibration snapshots because the geometries are different:
 
