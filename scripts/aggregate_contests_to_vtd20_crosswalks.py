@@ -7,6 +7,11 @@ import sys
 from collections import OrderedDict
 from pathlib import Path
 
+if __package__:
+    from .margin_palette import margin_color
+else:
+    from margin_palette import margin_color
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.candidate_name_normalization import normalize_candidate_fields  # noqa: E402
 
@@ -53,33 +58,6 @@ def norm(value: str) -> str:
 CURRENT_2024_ALIAS_TARGETS = {
     norm(source): target for source, target in CURRENT_2024_ALIAS_TARGETS_RAW.items()
 }
-
-
-def margin_color(signed_pct: float) -> str:
-    if abs(signed_pct) < 0.001:
-        return "#f0f0f0"
-    party = "R" if signed_pct > 0 else "D"
-    absp = abs(signed_pct)
-    colors = [
-        (40, "R", "#67000d"),
-        (30, "R", "#a50f15"),
-        (20, "R", "#cb181d"),
-        (10, "R", "#ef3b2c"),
-        (5, "R", "#fc8a6a"),
-        (0, "R", "#fcbba1"),
-        (0, "D", "#c6dbef"),
-        (5, "D", "#9ecae1"),
-        (10, "D", "#6baed6"),
-        (20, "D", "#4292c6"),
-        (30, "D", "#2171b5"),
-        (40, "D", "#08519c"),
-    ]
-    best = "#f0f0f0"
-    for thresh, side, color in sorted(colors, reverse=True, key=lambda item: item[0]):
-        if side == party and absp >= thresh:
-            best = color
-            break
-    return best
 
 
 def split_integer_by_weights(total: int, weights: list[float]) -> list[int]:

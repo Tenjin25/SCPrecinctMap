@@ -5,38 +5,14 @@ import re
 from collections import OrderedDict
 from precinct_crosswalk import load_crosswalk_mappings
 
+if __package__:
+    from .margin_palette import margin_color
+else:
+    from margin_palette import margin_color
+
 
 def norm(s: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^A-Za-z0-9 .\-]", "", str(s or ""))).strip().upper()
-
-
-def margin_color(signed_pct: float) -> str:
-    if abs(signed_pct) < 0.001:
-        return "#f0f0f0"
-    party = "R" if signed_pct > 0 else "D"
-    absp = abs(signed_pct)
-    colors = [
-        (40, "R", "#67000d"),
-        (30, "R", "#a50f15"),
-        (20, "R", "#cb181d"),
-        (10, "R", "#ef3b2c"),
-        (5, "R", "#fc8a6a"),
-        (0, "R", "#fcbba1"),
-        (0, "T", "#f0f0f0"),
-        (0, "D", "#c6dbef"),
-        (5, "D", "#9ecae1"),
-        (10, "D", "#6baed6"),
-        (20, "D", "#4292c6"),
-        (30, "D", "#2171b5"),
-        (40, "D", "#08519c"),
-        (999, "D", "#08306b"),
-    ]
-    best = "#f0f0f0"
-    for thresh, p, color in sorted(colors, reverse=True, key=lambda x: x[0]):
-        if p == party and absp >= thresh:
-            best = color
-            break
-    return best
 
 
 def load_precinct_display_by_norm(voting_precincts_geojson_path: str) -> dict[str, str]:

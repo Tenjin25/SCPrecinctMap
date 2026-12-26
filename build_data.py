@@ -36,6 +36,8 @@ import zipfile
 from scripts.certified_recount_overrides import apply_certified_recounts
 from scripts.candidate_name_normalization import normalize_candidate_fields, should_normalize_candidate_json
 
+from scripts.margin_palette import margin_color
+
 try:
     import shapefile  # pip install pyshp
 except ImportError:
@@ -178,16 +180,6 @@ SKIP_DISTRICT_OFFICES = {'us_house', 'state_house', 'state_senate'}
 # shares inferred from matched precinct rows in the same contest/year.
 ENABLE_UNMATCHED_COUNTY_SHARE_FALLBACK = False
 
-# Coloring thresholds – positive margin_pct means Republican wins.
-_COLORS = [
-    (40, 'R', '#67000d'), (30, 'R', '#a50f15'), (20, 'R', '#cb181d'),
-    (10, 'R', '#ef3b2c'), ( 5, 'R', '#fc8a6a'), ( 0, 'R', '#fcbba1'),
-    ( 0, 'T', '#f0f0f0'),
-    ( 0, 'D', '#c6dbef'), ( 5, 'D', '#9ecae1'), (10, 'D', '#6baed6'),
-    (20, 'D', '#4292c6'), (30, 'D', '#2171b5'), (40, 'D', '#08519c'),
-    (999,'D', '#08306b'),
-]
-
 # Priority order for manifest display (lower = shown first in dropdown)
 _PRIORITY = {
     'president': 0, 'governor': 1, 'us_senate': 2, 'attorney_general': 3,
@@ -238,20 +230,6 @@ def normalize_party(party: str) -> str:
     if p in {'WFP', 'WORKING FAMILIES', 'WORKINGFAMILIES'}:
         return 'WFP'
     return p
-
-
-def margin_color(signed_pct: float) -> str:
-    if abs(signed_pct) < 0.001:
-        return '#f0f0f0'
-    party = 'R' if signed_pct > 0 else 'D'
-    absp  = abs(signed_pct)
-    # Walk from highest threshold down to 0
-    best = '#f0f0f0'
-    for thresh, p, color in sorted(_COLORS, reverse=True, key=lambda x: x[0]):
-        if p == party and absp >= thresh:
-            best = color
-            break
-    return best
 
 
 def write_json(obj, path: str, *, indent=None) -> None:

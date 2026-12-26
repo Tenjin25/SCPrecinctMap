@@ -39,7 +39,7 @@
       "margin": -1656,
       "margin_pct": -48.7776,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Anderson",
@@ -65,7 +65,7 @@
       "margin": -1547,
       "margin_pct": -25.4734,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Barnwell",
@@ -78,7 +78,7 @@
       "margin": 795,
       "margin_pct": 8.6535,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Beaufort",
@@ -117,7 +117,7 @@
       "margin": 598,
       "margin_pct": 8.0942,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Charleston",
@@ -130,7 +130,7 @@
       "margin": 29878,
       "margin_pct": 17.278,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Cherokee",
@@ -156,7 +156,7 @@
       "margin": 685,
       "margin_pct": 5.0316,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#fcae91"
     },
     {
       "county": "Chesterfield",
@@ -169,7 +169,7 @@
       "margin": 2691,
       "margin_pct": 16.8019,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Clarendon",
@@ -182,7 +182,7 @@
       "margin": 512,
       "margin_pct": 3.4284,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Colleton",
@@ -195,7 +195,7 @@
       "margin": 3081,
       "margin_pct": 18.6784,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Darlington",
@@ -208,7 +208,7 @@
       "margin": 2925,
       "margin_pct": 10.1274,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Dillon",
@@ -221,7 +221,7 @@
       "margin": 1176,
       "margin_pct": 10.7682,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Dorchester",
@@ -260,7 +260,7 @@
       "margin": -1803,
       "margin_pct": -16.6451,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Florence",
@@ -273,7 +273,7 @@
       "margin": 8423,
       "margin_pct": 14.8439,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Georgetown",
@@ -325,7 +325,7 @@
       "margin": -1253,
       "margin_pct": -15.0982,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Horry",
@@ -351,7 +351,7 @@
       "margin": 354,
       "margin_pct": 3.3393,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Kershaw",
@@ -403,7 +403,7 @@
       "margin": -2079,
       "margin_pct": -26.4235,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Lexington",
@@ -429,7 +429,7 @@
       "margin": -2035,
       "margin_pct": -14.9787,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Marlboro",
@@ -442,7 +442,7 @@
       "margin": -1232,
       "margin_pct": -12.3015,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Mccormick",
@@ -455,7 +455,7 @@
       "margin": 563,
       "margin_pct": 11.2174,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Newberry",
@@ -494,7 +494,7 @@
       "margin": -12544,
       "margin_pct": -32.8781,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Pickens",
@@ -520,7 +520,7 @@
       "margin": -24165,
       "margin_pct": -14.6093,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Saluda",
@@ -559,7 +559,7 @@
       "margin": -2495,
       "margin_pct": -5.7791,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Union",
@@ -585,7 +585,7 @@
       "margin": -3764,
       "margin_pct": -26.007,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "York",
@@ -637,7 +637,7 @@
       "margin": -13,
       "margin_pct": -1.9578,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Abbeville - Abbeville No. 3",
@@ -702,7 +702,7 @@
       "margin": -65,
       "margin_pct": -7.1823,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Abbeville - Cold Springs",
@@ -819,7 +819,7 @@
       "margin": -235,
       "margin_pct": -44.0075,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Aiken - Aiken No. 3",
@@ -832,7 +832,7 @@
       "margin": -410,
       "margin_pct": -60.2941,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Aiken - Aiken No. 4",
@@ -845,7 +845,7 @@
       "margin": -186,
       "margin_pct": -62.8378,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Aiken - Aiken No. 47",
@@ -871,7 +871,7 @@
       "margin": 16,
       "margin_pct": 3.125,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Aiken - Aiken No. 6",
@@ -936,7 +936,7 @@
       "margin": 34,
       "margin_pct": 7.8522,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Aiken - Beech Island",
@@ -949,7 +949,7 @@
       "margin": -22,
       "margin_pct": -2.5143,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Aiken - Belvedere No. 44",
@@ -975,7 +975,7 @@
       "margin": 3,
       "margin_pct": 0.5068,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f4c9c5"
     },
     {
       "county": "Aiken - Belvedere No. 74",
@@ -1001,7 +1001,7 @@
       "margin": 54,
       "margin_pct": 6.1785,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Aiken - Community No. 86",
@@ -1053,7 +1053,7 @@
       "margin": -174,
       "margin_pct": -30.2609,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Aiken - Cedar Creek No. 64",
@@ -1079,7 +1079,7 @@
       "margin": -230,
       "margin_pct": -34.0237,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Aiken - Clearwater",
@@ -1092,7 +1092,7 @@
       "margin": 44,
       "margin_pct": 13.75,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Aiken - College Acres",
@@ -1417,7 +1417,7 @@
       "margin": 55,
       "margin_pct": 8.567,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Aiken - Montmorenci No. 22",
@@ -1469,7 +1469,7 @@
       "margin": 89,
       "margin_pct": 16.1525,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Aiken - N. Augusta No. 27",
@@ -1521,7 +1521,7 @@
       "margin": -6,
       "margin_pct": -1.005,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Aiken - N. Augusta No. 55",
@@ -1599,7 +1599,7 @@
       "margin": 83,
       "margin_pct": 9.6963,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Aiken - New Holland",
@@ -1677,7 +1677,7 @@
       "margin": -32,
       "margin_pct": -8.3117,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Aiken - Sandstone No. 70",
@@ -1742,7 +1742,7 @@
       "margin": -49,
       "margin_pct": -5.5936,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Aiken - Six Points No. 35",
@@ -1768,7 +1768,7 @@
       "margin": -397,
       "margin_pct": -74.2056,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Aiken - Sleepy Hollow No. 65",
@@ -1833,7 +1833,7 @@
       "margin": 53,
       "margin_pct": 14.1333,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Aiken - Talatha",
@@ -1872,7 +1872,7 @@
       "margin": 175,
       "margin_pct": 17.2754,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Aiken - Ward",
@@ -1911,7 +1911,7 @@
       "margin": 33,
       "margin_pct": 7.6566,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Aiken - Willow Springs",
@@ -1963,7 +1963,7 @@
       "margin": -149,
       "margin_pct": -47.1519,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Allendale - Allendale No. 2",
@@ -1976,7 +1976,7 @@
       "margin": -256,
       "margin_pct": -85.6187,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Allendale - Fairfax No. 1",
@@ -1989,7 +1989,7 @@
       "margin": -40,
       "margin_pct": -17.8571,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Allendale - Fairfax No. 2",
@@ -2002,7 +2002,7 @@
       "margin": -284,
       "margin_pct": -65.8933,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Allendale - Martin",
@@ -2015,7 +2015,7 @@
       "margin": -84,
       "margin_pct": -52.8302,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Allendale - Sycamore",
@@ -2054,7 +2054,7 @@
       "margin": -81,
       "margin_pct": -24.8466,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Anderson - Anderson 1/1",
@@ -2145,7 +2145,7 @@
       "margin": -23,
       "margin_pct": -6.8047,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Anderson - Anderson 3/2",
@@ -2158,7 +2158,7 @@
       "margin": -347,
       "margin_pct": -32.0999,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Anderson - Anderson 4/1",
@@ -2171,7 +2171,7 @@
       "margin": -146,
       "margin_pct": -49.4915,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Anderson - Anderson 4/2",
@@ -2184,7 +2184,7 @@
       "margin": -215,
       "margin_pct": -67.1875,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Anderson - Anderson 6/2",
@@ -2197,7 +2197,7 @@
       "margin": -189,
       "margin_pct": -40.2128,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Anderson - Anderson 5/B",
@@ -2210,7 +2210,7 @@
       "margin": -286,
       "margin_pct": -57.5453,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Anderson - Anderson 6/1",
@@ -2249,7 +2249,7 @@
       "margin": 34,
       "margin_pct": 10.3976,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Anderson - Barker's Creek-McAdams",
@@ -2353,7 +2353,7 @@
       "margin": -49,
       "margin_pct": -14.759,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Anderson - Neal's Creek",
@@ -2483,7 +2483,7 @@
       "margin": 45,
       "margin_pct": 15.2027,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Anderson - Friendship",
@@ -2613,7 +2613,7 @@
       "margin": 24,
       "margin_pct": 11.9403,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Anderson - Mountain Creek",
@@ -2730,7 +2730,7 @@
       "margin": 176,
       "margin_pct": 16.4026,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Anderson - Hopewell",
@@ -3094,7 +3094,7 @@
       "margin": 64,
       "margin_pct": 15.7635,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Bamberg - East Denmark",
@@ -3107,7 +3107,7 @@
       "margin": -504,
       "margin_pct": -60.4317,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Bamberg - North Bamberg",
@@ -3120,7 +3120,7 @@
       "margin": 107,
       "margin_pct": 12.5293,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Bamberg - Edisto",
@@ -3146,7 +3146,7 @@
       "margin": 14,
       "margin_pct": 11.1111,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Bamberg - Govan",
@@ -3159,7 +3159,7 @@
       "margin": -30,
       "margin_pct": -34.0909,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Bamberg - Olar",
@@ -3172,7 +3172,7 @@
       "margin": 26,
       "margin_pct": 12.7451,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Bamberg - Hightower's Mill",
@@ -3185,7 +3185,7 @@
       "margin": -2,
       "margin_pct": -3.5714,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Bamberg - Kearse",
@@ -3224,7 +3224,7 @@
       "margin": -435,
       "margin_pct": -47.9603,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Bamberg - West Denmark",
@@ -3237,7 +3237,7 @@
       "margin": -447,
       "margin_pct": -70.283,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Barnwell - Barnwell 1",
@@ -3250,7 +3250,7 @@
       "margin": 5,
       "margin_pct": 1.7065,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Barnwell - Snelling",
@@ -3263,7 +3263,7 @@
       "margin": 68,
       "margin_pct": 10.8108,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Barnwell - Williston 2",
@@ -3302,7 +3302,7 @@
       "margin": -184,
       "margin_pct": -39.1489,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Barnwell - Barnwell 3",
@@ -3341,7 +3341,7 @@
       "margin": -95,
       "margin_pct": -15.0555,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Barnwell - Elko",
@@ -3354,7 +3354,7 @@
       "margin": 30,
       "margin_pct": 9.3168,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Barnwell - Blackville 2",
@@ -3367,7 +3367,7 @@
       "margin": -99,
       "margin_pct": -32.2476,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Barnwell - Healing Springs",
@@ -3380,7 +3380,7 @@
       "margin": -230,
       "margin_pct": -52.5114,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Barnwell - Friendship",
@@ -3419,7 +3419,7 @@
       "margin": -133,
       "margin_pct": -19.0272,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Barnwell - Williston 3",
@@ -3445,7 +3445,7 @@
       "margin": -46,
       "margin_pct": -12.5,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Beaufort - Beaufort 2",
@@ -3705,7 +3705,7 @@
       "margin": 36,
       "margin_pct": 6.2827,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Beaufort - Bluffton 3",
@@ -3926,7 +3926,7 @@
       "margin": -172,
       "margin_pct": -40,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Beaufort - Burton 4",
@@ -3939,7 +3939,7 @@
       "margin": 55,
       "margin_pct": 13.4146,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Beaufort - Burton 1C",
@@ -3952,7 +3952,7 @@
       "margin": 27,
       "margin_pct": 13.9175,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Beaufort - Burton 1D",
@@ -4056,7 +4056,7 @@
       "margin": -27,
       "margin_pct": -12.2172,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Beaufort - Chechessee 3",
@@ -4121,7 +4121,7 @@
       "margin": -90,
       "margin_pct": -18.3299,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Beaufort - Daufuskie",
@@ -4251,7 +4251,7 @@
       "margin": 111,
       "margin_pct": 18.5,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Beaufort - Hilton Head 1B",
@@ -4290,7 +4290,7 @@
       "margin": -67,
       "margin_pct": -14.2553,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Beaufort - Hilton Head 2D",
@@ -4303,7 +4303,7 @@
       "margin": -16,
       "margin_pct": -14.2857,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Beaufort - Hilton Head 2C",
@@ -4797,7 +4797,7 @@
       "margin": 65,
       "margin_pct": 13.1048,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Beaufort - Rose Hill 1",
@@ -4836,7 +4836,7 @@
       "margin": -242,
       "margin_pct": -46.9903,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Beaufort - St. Helena 1B",
@@ -4849,7 +4849,7 @@
       "margin": -262,
       "margin_pct": -45.4073,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Beaufort - St. Helena 1C",
@@ -4875,7 +4875,7 @@
       "margin": -46,
       "margin_pct": -7.9447,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Beaufort - St. Helena 2B",
@@ -4888,7 +4888,7 @@
       "margin": -210,
       "margin_pct": -36.4583,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Beaufort - St. Helena 2C",
@@ -4914,7 +4914,7 @@
       "margin": 74,
       "margin_pct": 15.4812,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Beaufort - Seabrook 2",
@@ -4927,7 +4927,7 @@
       "margin": -115,
       "margin_pct": -29.1878,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Beaufort - Seabrook 3",
@@ -4953,7 +4953,7 @@
       "margin": 1,
       "margin_pct": 0.1916,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f7f7f7"
     },
     {
       "county": "Beaufort - Sheldon 2",
@@ -4966,7 +4966,7 @@
       "margin": -231,
       "margin_pct": -64.5251,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Beaufort - Sun City 1",
@@ -5109,7 +5109,7 @@
       "margin": -90,
       "margin_pct": -17.1103,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Berkeley - Bethera",
@@ -5135,7 +5135,7 @@
       "margin": 115,
       "margin_pct": 17.638,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Berkeley - Bonneau",
@@ -5174,7 +5174,7 @@
       "margin": -293,
       "margin_pct": -54.6642,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Berkeley - Yellow House",
@@ -5434,7 +5434,7 @@
       "margin": -107,
       "margin_pct": -32.1321,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Berkeley - Medway",
@@ -5629,7 +5629,7 @@
       "margin": -92,
       "margin_pct": -11.1111,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Berkeley - St. James",
@@ -5655,7 +5655,7 @@
       "margin": 23,
       "margin_pct": 3.1421,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Berkeley - Howe Hall 1",
@@ -5668,7 +5668,7 @@
       "margin": 116,
       "margin_pct": 12.1339,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Berkeley - Huger",
@@ -5681,7 +5681,7 @@
       "margin": -146,
       "margin_pct": -24.2123,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Berkeley - Jamestown",
@@ -5694,7 +5694,7 @@
       "margin": -14,
       "margin_pct": -4.4586,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Berkeley - Lebanon",
@@ -5785,7 +5785,7 @@
       "margin": 142,
       "margin_pct": 15.5873,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Berkeley - Moncks Corner 4",
@@ -5824,7 +5824,7 @@
       "margin": -301,
       "margin_pct": -48.2372,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Berkeley - Pimlico",
@@ -5902,7 +5902,7 @@
       "margin": -293,
       "margin_pct": -52.6032,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Berkeley - Seventy Eight",
@@ -5941,7 +5941,7 @@
       "margin": 37,
       "margin_pct": 16.2996,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Berkeley - St. Stephen 1",
@@ -5954,7 +5954,7 @@
       "margin": -362,
       "margin_pct": -55.6068,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Berkeley - St. Stephen 2",
@@ -5967,7 +5967,7 @@
       "margin": 55,
       "margin_pct": 8.3969,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Berkeley - Stone Lake",
@@ -6045,7 +6045,7 @@
       "margin": 125,
       "margin_pct": 19.7785,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Berkeley - The Village",
@@ -6071,7 +6071,7 @@
       "margin": 32,
       "margin_pct": 8.9136,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Berkeley - Wassamassaw 2",
@@ -6201,7 +6201,7 @@
       "margin": 51,
       "margin_pct": 12.782,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Calhoun - Center Hill",
@@ -6214,7 +6214,7 @@
       "margin": -21,
       "margin_pct": -3.5294,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Calhoun - Creston",
@@ -6240,7 +6240,7 @@
       "margin": 101,
       "margin_pct": 19.6881,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Calhoun - Dixie",
@@ -6253,7 +6253,7 @@
       "margin": -351,
       "margin_pct": -40.4378,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Calhoun - Fall Branch",
@@ -6266,7 +6266,7 @@
       "margin": 58,
       "margin_pct": 19.863,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Calhoun - Fort Motte",
@@ -6279,7 +6279,7 @@
       "margin": 12,
       "margin_pct": 7.4534,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Calhoun - Midway",
@@ -6305,7 +6305,7 @@
       "margin": 2,
       "margin_pct": 0.8772,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f4c9c5"
     },
     {
       "county": "Calhoun - Sandy Run",
@@ -6344,7 +6344,7 @@
       "margin": 18,
       "margin_pct": 3.0303,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Charleston - Charleston 1",
@@ -6370,7 +6370,7 @@
       "margin": -66,
       "margin_pct": -24.0876,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Charleston - Charleston 11",
@@ -6383,7 +6383,7 @@
       "margin": 28,
       "margin_pct": 4.6358,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Charleston - Charleston 12",
@@ -6396,7 +6396,7 @@
       "margin": -172,
       "margin_pct": -29.5533,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Charleston - Charleston 13",
@@ -6409,7 +6409,7 @@
       "margin": -219,
       "margin_pct": -41.954,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - Charleston 14",
@@ -6422,7 +6422,7 @@
       "margin": -146,
       "margin_pct": -32.4444,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Charleston - Charleston 15",
@@ -6435,7 +6435,7 @@
       "margin": -356,
       "margin_pct": -69.2607,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - Charleston 16",
@@ -6448,7 +6448,7 @@
       "margin": -210,
       "margin_pct": -40.0763,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - Charleston 17",
@@ -6461,7 +6461,7 @@
       "margin": -104,
       "margin_pct": -22.0339,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Charleston - Charleston 18",
@@ -6474,7 +6474,7 @@
       "margin": -372,
       "margin_pct": -59.52,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - Charleston 19",
@@ -6487,7 +6487,7 @@
       "margin": -190,
       "margin_pct": -46.3415,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - Charleston 2",
@@ -6513,7 +6513,7 @@
       "margin": -49,
       "margin_pct": -7.4924,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Charleston - Charleston 21",
@@ -6526,7 +6526,7 @@
       "margin": -179,
       "margin_pct": -56.8254,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - Charleston 3",
@@ -6552,7 +6552,7 @@
       "margin": 68,
       "margin_pct": 15.4195,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - Charleston 5",
@@ -6578,7 +6578,7 @@
       "margin": 27,
       "margin_pct": 5.4767,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#fcae91"
     },
     {
       "county": "Charleston - Charleston 7",
@@ -6591,7 +6591,7 @@
       "margin": 32,
       "margin_pct": 5.4983,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#fcae91"
     },
     {
       "county": "Charleston - Charleston 8",
@@ -6604,7 +6604,7 @@
       "margin": -274,
       "margin_pct": -56.3786,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - Charleston 9",
@@ -6617,7 +6617,7 @@
       "margin": -89,
       "margin_pct": -22.5888,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Charleston - Christ Church",
@@ -6630,7 +6630,7 @@
       "margin": 14,
       "margin_pct": 3.3573,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Charleston - Deer Park 1A",
@@ -6643,7 +6643,7 @@
       "margin": -20,
       "margin_pct": -3.9448,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Charleston - Deer Park 1B",
@@ -6656,7 +6656,7 @@
       "margin": 189,
       "margin_pct": 19.3252,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - Deer Park 2A",
@@ -6669,7 +6669,7 @@
       "margin": 158,
       "margin_pct": 14.4821,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - Deer Park 2B",
@@ -6682,7 +6682,7 @@
       "margin": 98,
       "margin_pct": 13.3152,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - Deer Park 2C",
@@ -6708,7 +6708,7 @@
       "margin": -38,
       "margin_pct": -4.7323,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Charleston - Edisto Island",
@@ -6721,7 +6721,7 @@
       "margin": 98,
       "margin_pct": 13.2075,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - Folly Beach 1",
@@ -6877,7 +6877,7 @@
       "margin": 151,
       "margin_pct": 19.0416,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - James Island 19",
@@ -6890,7 +6890,7 @@
       "margin": 135,
       "margin_pct": 18.6722,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - James Island 1A",
@@ -6916,7 +6916,7 @@
       "margin": -153,
       "margin_pct": -47.0769,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - James Island 20",
@@ -6929,7 +6929,7 @@
       "margin": 127,
       "margin_pct": 17.688,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - James Island 22",
@@ -6955,7 +6955,7 @@
       "margin": -202,
       "margin_pct": -54.7425,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - James Island 5A",
@@ -7020,7 +7020,7 @@
       "margin": 58,
       "margin_pct": 11.3281,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - James Island 8B",
@@ -7072,7 +7072,7 @@
       "margin": -31,
       "margin_pct": -4.7546,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Charleston - Johns Island 2",
@@ -7111,7 +7111,7 @@
       "margin": 13,
       "margin_pct": 2.7197,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Charleston - Johns Island 3B",
@@ -7124,7 +7124,7 @@
       "margin": 121,
       "margin_pct": 15.8585,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - Seabrook",
@@ -7163,7 +7163,7 @@
       "margin": -15,
       "margin_pct": -1.3724,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Charleston - Lincolnville",
@@ -7176,7 +7176,7 @@
       "margin": 84,
       "margin_pct": 11.3667,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - McClellanville",
@@ -7189,7 +7189,7 @@
       "margin": -216,
       "margin_pct": -26.601,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Charleston - Mt. Pleasant 1",
@@ -7462,7 +7462,7 @@
       "margin": -173,
       "margin_pct": -76.8889,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - Mt. Pleasant 27",
@@ -7709,7 +7709,7 @@
       "margin": -258,
       "margin_pct": -72.6761,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 10",
@@ -7722,7 +7722,7 @@
       "margin": -250,
       "margin_pct": -44.0141,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 11",
@@ -7761,7 +7761,7 @@
       "margin": -251,
       "margin_pct": -64.1944,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 14",
@@ -7774,7 +7774,7 @@
       "margin": -32,
       "margin_pct": -10.8475,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Charleston - North Charleston 15",
@@ -7787,7 +7787,7 @@
       "margin": -243,
       "margin_pct": -51.3742,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 8",
@@ -7800,7 +7800,7 @@
       "margin": 61,
       "margin_pct": 16.7123,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - North Charleston 7",
@@ -7813,7 +7813,7 @@
       "margin": -365,
       "margin_pct": -67.4677,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 16",
@@ -7826,7 +7826,7 @@
       "margin": -140,
       "margin_pct": -37.3333,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Charleston - North Charleston 17",
@@ -7839,7 +7839,7 @@
       "margin": -176,
       "margin_pct": -62.4113,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 25",
@@ -7852,7 +7852,7 @@
       "margin": -150,
       "margin_pct": -53.7634,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 18",
@@ -7865,7 +7865,7 @@
       "margin": -239,
       "margin_pct": -36.9969,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Charleston - North Charleston 24",
@@ -7878,7 +7878,7 @@
       "margin": -238,
       "margin_pct": -25.7297,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Charleston - North Charleston 19",
@@ -7891,7 +7891,7 @@
       "margin": -196,
       "margin_pct": -49.1228,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 2",
@@ -7904,7 +7904,7 @@
       "margin": -116,
       "margin_pct": -73.4177,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 20",
@@ -7917,7 +7917,7 @@
       "margin": 38,
       "margin_pct": 13.0584,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - North Charleston 21",
@@ -7930,7 +7930,7 @@
       "margin": -98,
       "margin_pct": -19.8783,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Charleston - North Charleston 22",
@@ -7943,7 +7943,7 @@
       "margin": -163,
       "margin_pct": -28.0551,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Charleston - North Charleston 23",
@@ -7956,7 +7956,7 @@
       "margin": 5,
       "margin_pct": 0.6868,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f4c9c5"
     },
     {
       "county": "Charleston - North Charleston 26",
@@ -7969,7 +7969,7 @@
       "margin": -125,
       "margin_pct": -58.1395,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 27",
@@ -7982,7 +7982,7 @@
       "margin": -122,
       "margin_pct": -29.0476,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Charleston - North Charleston 28",
@@ -7995,7 +7995,7 @@
       "margin": -99,
       "margin_pct": -37.0787,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Charleston - North Charleston 29",
@@ -8008,7 +8008,7 @@
       "margin": -55,
       "margin_pct": -16.2242,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Charleston - North Charleston 3",
@@ -8034,7 +8034,7 @@
       "margin": -249,
       "margin_pct": -32.129,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Charleston - North Charleston 4",
@@ -8047,7 +8047,7 @@
       "margin": -259,
       "margin_pct": -63.1707,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 5",
@@ -8060,7 +8060,7 @@
       "margin": -487,
       "margin_pct": -73.0135,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 6",
@@ -8073,7 +8073,7 @@
       "margin": -402,
       "margin_pct": -75.4221,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - North Charleston 9",
@@ -8086,7 +8086,7 @@
       "margin": -17,
       "margin_pct": -2.6398,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Charleston - St. Andrews 1",
@@ -8099,7 +8099,7 @@
       "margin": 32,
       "margin_pct": 11.9403,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - St. Andrews 10",
@@ -8112,7 +8112,7 @@
       "margin": 48,
       "margin_pct": 9.816,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Charleston - St. Andrews 14",
@@ -8190,7 +8190,7 @@
       "margin": -105,
       "margin_pct": -25.3012,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Charleston - St. Andrews 16",
@@ -8229,7 +8229,7 @@
       "margin": -101,
       "margin_pct": -14.4699,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Charleston - St. Andrews 19",
@@ -8242,7 +8242,7 @@
       "margin": -50,
       "margin_pct": -43.1034,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - St. Andrews 20",
@@ -8255,7 +8255,7 @@
       "margin": 51,
       "margin_pct": 5.2795,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#fcae91"
     },
     {
       "county": "Charleston - St. Andrews 2",
@@ -8268,7 +8268,7 @@
       "margin": 45,
       "margin_pct": 8.4586,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Charleston - St. Andrews 22",
@@ -8294,7 +8294,7 @@
       "margin": 23,
       "margin_pct": 5.5556,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Charleston - St. Andrews 24",
@@ -8307,7 +8307,7 @@
       "margin": -35,
       "margin_pct": -7.7778,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Charleston - St. Andrews 25",
@@ -8320,7 +8320,7 @@
       "margin": -11,
       "margin_pct": -2.3656,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Charleston - St. Andrews 26",
@@ -8333,7 +8333,7 @@
       "margin": 99,
       "margin_pct": 18.609,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - St. Andrews 27",
@@ -8385,7 +8385,7 @@
       "margin": -224,
       "margin_pct": -39.2982,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Charleston - St. Andrews 30",
@@ -8554,7 +8554,7 @@
       "margin": -126,
       "margin_pct": -40.6452,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - St. Andrews 9",
@@ -8567,7 +8567,7 @@
       "margin": -283,
       "margin_pct": -62.1978,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - St. Pauls 1",
@@ -8580,7 +8580,7 @@
       "margin": -211,
       "margin_pct": -42.6263,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Charleston - St. Pauls 2A",
@@ -8593,7 +8593,7 @@
       "margin": -66,
       "margin_pct": -15.7143,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Charleston - St. Pauls 2B",
@@ -8606,7 +8606,7 @@
       "margin": -55,
       "margin_pct": -9.0312,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Charleston - St. Pauls 3",
@@ -8632,7 +8632,7 @@
       "margin": -280,
       "margin_pct": -38.7275,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Charleston - St. Pauls 5",
@@ -8645,7 +8645,7 @@
       "margin": 43,
       "margin_pct": 10,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - St. Pauls 6",
@@ -8684,7 +8684,7 @@
       "margin": 66,
       "margin_pct": 12.1996,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Charleston - Wadmalaw Island 2",
@@ -8697,7 +8697,7 @@
       "margin": -83,
       "margin_pct": -15.6309,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Cherokee - Allens",
@@ -8723,7 +8723,7 @@
       "margin": -25,
       "margin_pct": -3.3378,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Cherokee - Gaffney Ward No. 3",
@@ -8736,7 +8736,7 @@
       "margin": -219,
       "margin_pct": -55.7252,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Cherokee - Gaffney Ward No. 2",
@@ -8749,7 +8749,7 @@
       "margin": -261,
       "margin_pct": -51.277,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Cherokee - Antioch and King's Creek",
@@ -8840,7 +8840,7 @@
       "margin": -121,
       "margin_pct": -38.1703,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Cherokee - Gaffney Ward No. 4",
@@ -8853,7 +8853,7 @@
       "margin": 29,
       "margin_pct": 4.6474,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Cherokee - Macedonia",
@@ -8879,7 +8879,7 @@
       "margin": -97,
       "margin_pct": -29.7546,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Cherokee - Gaffney Ward No. 5",
@@ -8970,7 +8970,7 @@
       "margin": 12,
       "margin_pct": 3.5928,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Cherokee - Littlejohn's and Sarratt's",
@@ -9022,7 +9022,7 @@
       "margin": 56,
       "margin_pct": 11.7647,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Cherokee - Timber Ridge",
@@ -9087,7 +9087,7 @@
       "margin": -106,
       "margin_pct": -26.1084,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Chester - Chester, Ward 2",
@@ -9100,7 +9100,7 @@
       "margin": -174,
       "margin_pct": -52.7273,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Chester - Baton Rouge",
@@ -9126,7 +9126,7 @@
       "margin": 17,
       "margin_pct": 3.0357,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Chester - Great Falls",
@@ -9139,7 +9139,7 @@
       "margin": 40,
       "margin_pct": 7.3394,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Chester - Blackstock",
@@ -9165,7 +9165,7 @@
       "margin": -204,
       "margin_pct": -38.7833,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Chester - Chester, Ward 3",
@@ -9178,7 +9178,7 @@
       "margin": -17,
       "margin_pct": -3.8375,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Chester - Chester, Ward 4",
@@ -9191,7 +9191,7 @@
       "margin": -156,
       "margin_pct": -41.0526,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Chester - Chester, Ward 5",
@@ -9230,7 +9230,7 @@
       "margin": -139,
       "margin_pct": -24.0484,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Chester - Fort Lawn",
@@ -9256,7 +9256,7 @@
       "margin": -8,
       "margin_pct": -5.8394,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Chester - Hazelwood",
@@ -9373,7 +9373,7 @@
       "margin": 151,
       "margin_pct": 16.7964,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Chesterfield - Bay Springs",
@@ -9412,7 +9412,7 @@
       "margin": -108,
       "margin_pct": -15.0209,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Chesterfield - Snow Hill-Vaughn",
@@ -9451,7 +9451,7 @@
       "margin": -37,
       "margin_pct": -6.5141,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Chesterfield - Pee Dee",
@@ -9477,7 +9477,7 @@
       "margin": -313,
       "margin_pct": -39.3711,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Chesterfield - Patrick",
@@ -9503,7 +9503,7 @@
       "margin": -67,
       "margin_pct": -13.8144,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Chesterfield - Pageland No. 2",
@@ -9516,7 +9516,7 @@
       "margin": 153,
       "margin_pct": 19.6658,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Chesterfield - Cheraw No. 1",
@@ -9542,7 +9542,7 @@
       "margin": 38,
       "margin_pct": 8.1023,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Chesterfield - Cheraw No. 4",
@@ -9555,7 +9555,7 @@
       "margin": -28,
       "margin_pct": -4.2424,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Chesterfield - Ruby",
@@ -9607,7 +9607,7 @@
       "margin": 93,
       "margin_pct": 10.8645,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Chesterfield - Grants Mill",
@@ -9685,7 +9685,7 @@
       "margin": 38,
       "margin_pct": 9.8191,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Clarendon - Barrineau",
@@ -9737,7 +9737,7 @@
       "margin": -140,
       "margin_pct": -52.0446,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Clarendon - Davis Station",
@@ -9776,7 +9776,7 @@
       "margin": 41,
       "margin_pct": 12.3494,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Clarendon - Hicks",
@@ -9828,7 +9828,7 @@
       "margin": -21,
       "margin_pct": -8.4677,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Clarendon - Manning No. 2",
@@ -9841,7 +9841,7 @@
       "margin": 25,
       "margin_pct": 7.2046,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Clarendon - Manning No. 3",
@@ -9867,7 +9867,7 @@
       "margin": -188,
       "margin_pct": -49.6042,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Clarendon - Manning No. 5",
@@ -9880,7 +9880,7 @@
       "margin": 43,
       "margin_pct": 10.6436,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Clarendon - New Zion",
@@ -9906,7 +9906,7 @@
       "margin": 7,
       "margin_pct": 3.9773,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Clarendon - Panola",
@@ -9919,7 +9919,7 @@
       "margin": -38,
       "margin_pct": -30.8943,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Clarendon - Paxville",
@@ -9932,7 +9932,7 @@
       "margin": -18,
       "margin_pct": -3.8136,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Clarendon - Sardinia-Gable",
@@ -9945,7 +9945,7 @@
       "margin": -63,
       "margin_pct": -29.0323,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Clarendon - Summerton No. 4",
@@ -9971,7 +9971,7 @@
       "margin": -31,
       "margin_pct": -36.0465,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Clarendon - Summerton No. 3",
@@ -9984,7 +9984,7 @@
       "margin": -197,
       "margin_pct": -50,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Clarendon - Turbeville",
@@ -10010,7 +10010,7 @@
       "margin": -51,
       "margin_pct": -10.4294,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Colleton - Ashton-Lodge",
@@ -10049,7 +10049,7 @@
       "margin": -67,
       "margin_pct": -13.5354,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Colleton - Canadys",
@@ -10075,7 +10075,7 @@
       "margin": -38,
       "margin_pct": -21.7143,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Colleton - Cottageville",
@@ -10114,7 +10114,7 @@
       "margin": -166,
       "margin_pct": -36.971,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Colleton - Jacksonboro",
@@ -10127,7 +10127,7 @@
       "margin": -103,
       "margin_pct": -47.6852,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Colleton - Hendersonville",
@@ -10140,7 +10140,7 @@
       "margin": -79,
       "margin_pct": -16.2218,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Colleton - Horse Pen",
@@ -10205,7 +10205,7 @@
       "margin": -6,
       "margin_pct": -1.7341,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Colleton - Peniel",
@@ -10257,7 +10257,7 @@
       "margin": -96,
       "margin_pct": -29.2683,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Colleton - Round O",
@@ -10348,7 +10348,7 @@
       "margin": -47,
       "margin_pct": -11.75,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Colleton - Walterboro No. 6",
@@ -10361,7 +10361,7 @@
       "margin": 37,
       "margin_pct": 9.204,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Colleton - Walterboro No. 3",
@@ -10374,7 +10374,7 @@
       "margin": -279,
       "margin_pct": -58.125,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Colleton - Walterboro No. 4",
@@ -10426,7 +10426,7 @@
       "margin": 27,
       "margin_pct": 16.6667,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Darlington - Antioch",
@@ -10439,7 +10439,7 @@
       "margin": 181,
       "margin_pct": 19.5887,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Darlington - Auburn",
@@ -10452,7 +10452,7 @@
       "margin": -198,
       "margin_pct": -53.2258,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Darlington - Swift Creek",
@@ -10478,7 +10478,7 @@
       "margin": -169,
       "margin_pct": -21.5013,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Darlington - Bethel",
@@ -10491,7 +10491,7 @@
       "margin": 43,
       "margin_pct": 10.804,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Darlington - Hartsville No. 4",
@@ -10504,7 +10504,7 @@
       "margin": -195,
       "margin_pct": -43.0464,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Darlington - Lydia",
@@ -10517,7 +10517,7 @@
       "margin": -147,
       "margin_pct": -36.0294,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Darlington - Black Creek-Clyde",
@@ -10569,7 +10569,7 @@
       "margin": 1,
       "margin_pct": 0.6993,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f4c9c5"
     },
     {
       "county": "Darlington - Darlington No. 2",
@@ -10582,7 +10582,7 @@
       "margin": -159,
       "margin_pct": -25.3185,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Darlington - Darlington No. 3",
@@ -10608,7 +10608,7 @@
       "margin": 43,
       "margin_pct": 5.9889,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Darlington - Indian Branch",
@@ -10634,7 +10634,7 @@
       "margin": 79,
       "margin_pct": 6.6949,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Darlington - Darlington No. 5",
@@ -10647,7 +10647,7 @@
       "margin": -499,
       "margin_pct": -77.605,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Darlington - Mechanicsville",
@@ -10660,7 +10660,7 @@
       "margin": -17,
       "margin_pct": -2.2398,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Darlington - Darlington No. 4",
@@ -10673,7 +10673,7 @@
       "margin": -118,
       "margin_pct": -21.6514,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Darlington - Emergency",
@@ -10686,7 +10686,7 @@
       "margin": -5,
       "margin_pct": -41.6667,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Darlington - Hartsville No. 1",
@@ -10725,7 +10725,7 @@
       "margin": 69,
       "margin_pct": 13.1179,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Darlington - Hartsville No. 8",
@@ -10751,7 +10751,7 @@
       "margin": -583,
       "margin_pct": -88.0665,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Darlington - Hartsville No. 9",
@@ -10803,7 +10803,7 @@
       "margin": -87,
       "margin_pct": -20.0461,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Darlington - Lamar No. 2",
@@ -10842,7 +10842,7 @@
       "margin": 26,
       "margin_pct": 2.8478,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Darlington - Society Hill",
@@ -10855,7 +10855,7 @@
       "margin": -140,
       "margin_pct": -28.866,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Dillon - Bermuda",
@@ -10881,7 +10881,7 @@
       "margin": -50,
       "margin_pct": -33.7838,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Dillon - East Dillon",
@@ -10959,7 +10959,7 @@
       "margin": 13,
       "margin_pct": 5.0584,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#fcae91"
     },
     {
       "county": "Dillon - Lake View",
@@ -10985,7 +10985,7 @@
       "margin": 69,
       "margin_pct": 5.3738,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#fcae91"
     },
     {
       "county": "Dillon - Little Rock",
@@ -10998,7 +10998,7 @@
       "margin": -65,
       "margin_pct": -17.0157,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Dillon - Manning",
@@ -11024,7 +11024,7 @@
       "margin": -14,
       "margin_pct": -12.963,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Dillon - Mt. Calvary",
@@ -11037,7 +11037,7 @@
       "margin": -191,
       "margin_pct": -19.0809,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Dillon - New Holly",
@@ -11076,7 +11076,7 @@
       "margin": -29,
       "margin_pct": -5.9548,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Dillon - South Dillon",
@@ -11089,7 +11089,7 @@
       "margin": -269,
       "margin_pct": -39.3275,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Dillon - West Dillon",
@@ -11102,7 +11102,7 @@
       "margin": -313,
       "margin_pct": -38.8337,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Dorchester - Archdale",
@@ -11453,7 +11453,7 @@
       "margin": 40,
       "margin_pct": 7.619,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Dorchester - Coastal 2",
@@ -11583,7 +11583,7 @@
       "margin": -189,
       "margin_pct": -54.4669,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Dorchester - Dorchester",
@@ -11687,7 +11687,7 @@
       "margin": 111,
       "margin_pct": 19.105,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Dorchester - Germantown",
@@ -11765,7 +11765,7 @@
       "margin": 82,
       "margin_pct": 18.1818,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Dorchester - Harleyville",
@@ -11791,7 +11791,7 @@
       "margin": -63,
       "margin_pct": -23.5955,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Dorchester - Indian Field 2",
@@ -11804,7 +11804,7 @@
       "margin": 39,
       "margin_pct": 8.9245,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Dorchester - Irongate",
@@ -11869,7 +11869,7 @@
       "margin": -91,
       "margin_pct": -13.6842,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Dorchester - Patriot",
@@ -11882,7 +11882,7 @@
       "margin": -192,
       "margin_pct": -29.313,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Dorchester - Miles/Jamison",
@@ -11947,7 +11947,7 @@
       "margin": -100,
       "margin_pct": -19.4553,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Dorchester - Oakbrook",
@@ -11986,7 +11986,7 @@
       "margin": 58,
       "margin_pct": 10.8007,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Dorchester - Ridgeville",
@@ -12012,7 +12012,7 @@
       "margin": 39,
       "margin_pct": 10.8033,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Dorchester - Rosinville",
@@ -12025,7 +12025,7 @@
       "margin": 106,
       "margin_pct": 15.0355,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Dorchester - Rosses",
@@ -12077,7 +12077,7 @@
       "margin": 83,
       "margin_pct": 16.2745,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Dorchester - St. George No. 2",
@@ -12142,7 +12142,7 @@
       "margin": 105,
       "margin_pct": 18.5841,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Dorchester - Tupperway",
@@ -12181,7 +12181,7 @@
       "margin": -12,
       "margin_pct": -3.0928,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Edgefield - Brunson",
@@ -12194,7 +12194,7 @@
       "margin": -49,
       "margin_pct": -17.0139,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Edgefield - Edgefield No. 1",
@@ -12220,7 +12220,7 @@
       "margin": 48,
       "margin_pct": 6.4343,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Edgefield - Harmony",
@@ -12246,7 +12246,7 @@
       "margin": -188,
       "margin_pct": -26.8956,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Edgefield - Johnston No. 2",
@@ -12259,7 +12259,7 @@
       "margin": -12,
       "margin_pct": -1.8462,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Edgefield - Merriwether No. 1",
@@ -12298,7 +12298,7 @@
       "margin": -7,
       "margin_pct": -2.7559,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Edgefield - Trenton",
@@ -12311,7 +12311,7 @@
       "margin": 67,
       "margin_pct": 11.8584,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Edgefield - Trenton 2",
@@ -12324,7 +12324,7 @@
       "margin": -113,
       "margin_pct": -13.5006,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Edgefield - Westside",
@@ -12350,7 +12350,7 @@
       "margin": -23,
       "margin_pct": -65.7143,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Fairfield - New Hope",
@@ -12376,7 +12376,7 @@
       "margin": -44,
       "margin_pct": -53.6585,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Fairfield - Blairs",
@@ -12389,7 +12389,7 @@
       "margin": -194,
       "margin_pct": -69.0391,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Fairfield - Monticello",
@@ -12402,7 +12402,7 @@
       "margin": -130,
       "margin_pct": -41.1392,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Fairfield - Feasterville",
@@ -12415,7 +12415,7 @@
       "margin": -53,
       "margin_pct": -29.4444,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Fairfield - Centerville",
@@ -12441,7 +12441,7 @@
       "margin": -203,
       "margin_pct": -20.7566,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Fairfield - Dutchman Creek",
@@ -12467,7 +12467,7 @@
       "margin": -1,
       "margin_pct": -0.2364,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#f7f7f7"
     },
     {
       "county": "Fairfield - Gladden Grove",
@@ -12480,7 +12480,7 @@
       "margin": 5,
       "margin_pct": 11.9048,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Fairfield - White Oak",
@@ -12493,7 +12493,7 @@
       "margin": -26,
       "margin_pct": -17.8082,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Fairfield - Greenbrier",
@@ -12506,7 +12506,7 @@
       "margin": -249,
       "margin_pct": -28.7197,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Fairfield - Hickory Ridge",
@@ -12519,7 +12519,7 @@
       "margin": -109,
       "margin_pct": -23.4914,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Fairfield - Lebanon",
@@ -12532,7 +12532,7 @@
       "margin": 23,
       "margin_pct": 6.4972,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Fairfield - Horeb-Glenn",
@@ -12545,7 +12545,7 @@
       "margin": -101,
       "margin_pct": -53.4392,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Fairfield - Jenkinsville",
@@ -12558,7 +12558,7 @@
       "margin": -198,
       "margin_pct": -56.0907,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Fairfield - Winnsboro No. 2",
@@ -12571,7 +12571,7 @@
       "margin": 4,
       "margin_pct": 0.7859,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f4c9c5"
     },
     {
       "county": "Fairfield - Simpson",
@@ -12584,7 +12584,7 @@
       "margin": 10,
       "margin_pct": 2.0534,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Fairfield - South Winnsboro",
@@ -12597,7 +12597,7 @@
       "margin": -167,
       "margin_pct": -51.5432,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Fairfield - Winnsboro Mills",
@@ -12610,7 +12610,7 @@
       "margin": -16,
       "margin_pct": -4.7904,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Fairfield - Winnsboro No. 1",
@@ -12623,7 +12623,7 @@
       "margin": -201,
       "margin_pct": -36.5455,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Florence - Back Swamp",
@@ -12649,7 +12649,7 @@
       "margin": -139,
       "margin_pct": -41.4925,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Cartersville",
@@ -12753,7 +12753,7 @@
       "margin": 107,
       "margin_pct": 11.5551,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Florence - Florence Ward 7",
@@ -12792,7 +12792,7 @@
       "margin": 224,
       "margin_pct": 15.0538,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Florence - Ebenezer 1",
@@ -12883,7 +12883,7 @@
       "margin": -418,
       "margin_pct": -86.5424,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Florence Ward 10",
@@ -12896,7 +12896,7 @@
       "margin": -206,
       "margin_pct": -82.7309,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Florence Ward 11",
@@ -12948,7 +12948,7 @@
       "margin": -81,
       "margin_pct": -45.2514,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Florence Ward 2",
@@ -12961,7 +12961,7 @@
       "margin": -343,
       "margin_pct": -81.0875,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Florence Ward 3",
@@ -12974,7 +12974,7 @@
       "margin": -463,
       "margin_pct": -87.6894,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Florence Ward 4",
@@ -12987,7 +12987,7 @@
       "margin": 37,
       "margin_pct": 12.4161,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Florence - Florence Ward 5",
@@ -13000,7 +13000,7 @@
       "margin": -73,
       "margin_pct": -16.5533,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Florence - Florence Ward 6",
@@ -13039,7 +13039,7 @@
       "margin": -522,
       "margin_pct": -87.7311,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Friendfield",
@@ -13065,7 +13065,7 @@
       "margin": -490,
       "margin_pct": -62.982,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Mars Bluff No. 2",
@@ -13091,7 +13091,7 @@
       "margin": 146,
       "margin_pct": 18.2957,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Florence - Hannah",
@@ -13143,7 +13143,7 @@
       "margin": -20,
       "margin_pct": -3.5026,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Florence - Lake City No. 1",
@@ -13156,7 +13156,7 @@
       "margin": -261,
       "margin_pct": -38.724,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Florence - Lake City No. 2",
@@ -13182,7 +13182,7 @@
       "margin": -66,
       "margin_pct": -8.8,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Florence - Lake City No. 4",
@@ -13195,7 +13195,7 @@
       "margin": -688,
       "margin_pct": -84.3137,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Leo",
@@ -13221,7 +13221,7 @@
       "margin": 178,
       "margin_pct": 18.4074,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Florence - McAllister Mill",
@@ -13247,7 +13247,7 @@
       "margin": -87,
       "margin_pct": -24.4382,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Florence - Olanta",
@@ -13260,7 +13260,7 @@
       "margin": 123,
       "margin_pct": 16.5323,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Florence - Pamplico No. 1",
@@ -13286,7 +13286,7 @@
       "margin": -126,
       "margin_pct": -34.4262,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Florence - Prospect",
@@ -13312,7 +13312,7 @@
       "margin": -131,
       "margin_pct": -30.6792,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Florence - Salem",
@@ -13338,7 +13338,7 @@
       "margin": 92,
       "margin_pct": 19.9566,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Florence - South Florence 1",
@@ -13364,7 +13364,7 @@
       "margin": -347,
       "margin_pct": -47.1467,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Spaulding",
@@ -13377,7 +13377,7 @@
       "margin": -362,
       "margin_pct": -75.891,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Tans Bay",
@@ -13403,7 +13403,7 @@
       "margin": -384,
       "margin_pct": -54.2373,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Florence - Timmonsville 2",
@@ -13416,7 +13416,7 @@
       "margin": 59,
       "margin_pct": 10.7468,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Florence - Vox",
@@ -13455,7 +13455,7 @@
       "margin": -287,
       "margin_pct": -39.4231,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Georgetown - Andrews Outside",
@@ -13468,7 +13468,7 @@
       "margin": 2,
       "margin_pct": 0.3175,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f7f7f7"
     },
     {
       "county": "Georgetown - Bethel",
@@ -13520,7 +13520,7 @@
       "margin": -481,
       "margin_pct": -55.4787,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Georgetown - Choppee",
@@ -13533,7 +13533,7 @@
       "margin": -207,
       "margin_pct": -43.0353,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Georgetown - Carver's Bay",
@@ -13598,7 +13598,7 @@
       "margin": -3,
       "margin_pct": -0.3953,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#f7f7f7"
     },
     {
       "county": "Georgetown - Dreamkeepers",
@@ -13611,7 +13611,7 @@
       "margin": -365,
       "margin_pct": -85.6808,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Georgetown - Georgetown No. 3",
@@ -13624,7 +13624,7 @@
       "margin": -321,
       "margin_pct": -64.3287,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Georgetown - Georgetown No. 4",
@@ -13676,7 +13676,7 @@
       "margin": -177,
       "margin_pct": -58.2237,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Georgetown - Murrells Inlet No. 1",
@@ -13741,7 +13741,7 @@
       "margin": -210,
       "margin_pct": -76.087,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Georgetown - Pawleys Island No. 1",
@@ -13819,7 +13819,7 @@
       "margin": -192,
       "margin_pct": -49.1049,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Georgetown - Pleasant Hill",
@@ -13858,7 +13858,7 @@
       "margin": -297,
       "margin_pct": -59.2814,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Georgetown - Santee",
@@ -13871,7 +13871,7 @@
       "margin": -302,
       "margin_pct": -55.5147,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Georgetown - Winyah Bay",
@@ -13897,7 +13897,7 @@
       "margin": -36,
       "margin_pct": -8.4507,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Greenville - Westside",
@@ -14040,7 +14040,7 @@
       "margin": -687,
       "margin_pct": -79.422,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenville - Belmont",
@@ -14053,7 +14053,7 @@
       "margin": -149,
       "margin_pct": -30.7216,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Greenville - Southside",
@@ -14105,7 +14105,7 @@
       "margin": -320,
       "margin_pct": -36.6552,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Greenville - Berea",
@@ -14118,7 +14118,7 @@
       "margin": 142,
       "margin_pct": 18.2519,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Greenville - Monaview",
@@ -14131,7 +14131,7 @@
       "margin": 112,
       "margin_pct": 12.6984,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Greenville - Lakeview",
@@ -14144,7 +14144,7 @@
       "margin": 247,
       "margin_pct": 19.8553,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Greenville - Boiling Springs",
@@ -14300,7 +14300,7 @@
       "margin": -275,
       "margin_pct": -42.3077,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenville - Castle Rock",
@@ -14339,7 +14339,7 @@
       "margin": 115,
       "margin_pct": 13.173,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Greenville - Circle Creek",
@@ -14430,7 +14430,7 @@
       "margin": -182,
       "margin_pct": -38.2353,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Greenville - Dove Tree",
@@ -14755,7 +14755,7 @@
       "margin": 109,
       "margin_pct": 7.2042,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Greenville - Greenville 1",
@@ -14794,7 +14794,7 @@
       "margin": 145,
       "margin_pct": 12.1951,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Greenville - Greenville 26",
@@ -14807,7 +14807,7 @@
       "margin": -55,
       "margin_pct": -5.9653,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Greenville - Greenville 14",
@@ -14820,7 +14820,7 @@
       "margin": -566,
       "margin_pct": -76.4865,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenville - Greenville 17",
@@ -14885,7 +14885,7 @@
       "margin": -471,
       "margin_pct": -48.0122,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenville - Greenville 20",
@@ -14950,7 +14950,7 @@
       "margin": 180,
       "margin_pct": 19.0678,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Greenville - Spring Forest",
@@ -14976,7 +14976,7 @@
       "margin": 65,
       "margin_pct": 11.9705,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Greenville - Greenville 27",
@@ -15041,7 +15041,7 @@
       "margin": -172,
       "margin_pct": -13.9951,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Greenville - Greenville 6",
@@ -15054,7 +15054,7 @@
       "margin": -98,
       "margin_pct": -43.75,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenville - Greenville 5",
@@ -15067,7 +15067,7 @@
       "margin": 79,
       "margin_pct": 5.8475,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Greenville - Greenville 7",
@@ -15080,7 +15080,7 @@
       "margin": -419,
       "margin_pct": -56.469,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenville - Greenville 8",
@@ -15093,7 +15093,7 @@
       "margin": -300,
       "margin_pct": -26.5252,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Greenville - Welcome",
@@ -15106,7 +15106,7 @@
       "margin": -42,
       "margin_pct": -4.2726,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Greenville - Grove",
@@ -15119,7 +15119,7 @@
       "margin": -59,
       "margin_pct": -7.4121,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Greenville - Simpsonville 1",
@@ -15314,7 +15314,7 @@
       "margin": 42,
       "margin_pct": 3.0679,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Greenville - Mauldin 6",
@@ -15431,7 +15431,7 @@
       "margin": -380,
       "margin_pct": -50.5319,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenville - Simpsonville 6",
@@ -15561,7 +15561,7 @@
       "margin": 165,
       "margin_pct": 15.5514,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Greenville - Suber Mill",
@@ -15652,7 +15652,7 @@
       "margin": -449,
       "margin_pct": -62.7972,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenville - Saluda",
@@ -15769,7 +15769,7 @@
       "margin": 63,
       "margin_pct": 5.4926,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#fcae91"
     },
     {
       "county": "Greenville - Wellington",
@@ -15847,7 +15847,7 @@
       "margin": 145,
       "margin_pct": 11.0772,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Greenwood - Airport",
@@ -15977,7 +15977,7 @@
       "margin": -60,
       "margin_pct": -11.2782,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Greenwood - Graham's Glen",
@@ -16003,7 +16003,7 @@
       "margin": 29,
       "margin_pct": 5.5556,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Greenwood - Coronaca",
@@ -16029,7 +16029,7 @@
       "margin": -134,
       "margin_pct": -48.0287,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenwood - Gideon's Way",
@@ -16042,7 +16042,7 @@
       "margin": -17,
       "margin_pct": -4.5946,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Greenwood - Emerald High",
@@ -16146,7 +16146,7 @@
       "margin": -181,
       "margin_pct": -58.1994,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenwood - Bee's Ferry",
@@ -16159,7 +16159,7 @@
       "margin": -313,
       "margin_pct": -82.1522,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenwood - Grandiflora Glen",
@@ -16172,7 +16172,7 @@
       "margin": 21,
       "margin_pct": 3.7634,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Greenwood - Ashley River Run",
@@ -16185,7 +16185,7 @@
       "margin": -103,
       "margin_pct": -46.1883,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Greenwood - Mountain Laurel",
@@ -16198,7 +16198,7 @@
       "margin": -40,
       "margin_pct": -7.1429,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Greenwood - Hope's Ferry",
@@ -16211,7 +16211,7 @@
       "margin": -25,
       "margin_pct": -16.0256,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Greenwood - Laco",
@@ -16237,7 +16237,7 @@
       "margin": -100,
       "margin_pct": -38.4615,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Greenwood - Fairhope Ferry",
@@ -16250,7 +16250,7 @@
       "margin": -62,
       "margin_pct": -13.9326,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Greenwood - Pebble Stone Way",
@@ -16289,7 +16289,7 @@
       "margin": -7,
       "margin_pct": -1.8135,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Greenwood - Lower Lake",
@@ -16497,7 +16497,7 @@
       "margin": 52,
       "margin_pct": 17.4497,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Hampton - Black Creek",
@@ -16536,7 +16536,7 @@
       "margin": 61,
       "margin_pct": 18.1548,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Hampton - Crocketville-Miley",
@@ -16562,7 +16562,7 @@
       "margin": 15,
       "margin_pct": 3.6946,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Hampton - Early Branch",
@@ -16575,7 +16575,7 @@
       "margin": 6,
       "margin_pct": 3.3708,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Hampton - Estill",
@@ -16588,7 +16588,7 @@
       "margin": -427,
       "margin_pct": -46.8716,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Hampton - Furman",
@@ -16601,7 +16601,7 @@
       "margin": -59,
       "margin_pct": -27.0642,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Hampton - Garnett",
@@ -16614,7 +16614,7 @@
       "margin": -66,
       "margin_pct": -74.1573,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Hampton - Gifford",
@@ -16627,7 +16627,7 @@
       "margin": -163,
       "margin_pct": -80.6931,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Hampton - Hampton No. 1",
@@ -16640,7 +16640,7 @@
       "margin": 16,
       "margin_pct": 3.5794,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Hampton - Hampton No. 2",
@@ -16653,7 +16653,7 @@
       "margin": 114,
       "margin_pct": 18.328,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Hampton - Hopewell",
@@ -16692,7 +16692,7 @@
       "margin": -2,
       "margin_pct": -4.878,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Hampton - Scotia",
@@ -16705,7 +16705,7 @@
       "margin": -135,
       "margin_pct": -71.0526,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Hampton - Varnville",
@@ -16718,7 +16718,7 @@
       "margin": -110,
       "margin_pct": -13.0332,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Hampton - Yemassee",
@@ -16731,7 +16731,7 @@
       "margin": -109,
       "margin_pct": -20.2226,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Horry - Adrian",
@@ -16770,7 +16770,7 @@
       "margin": -37,
       "margin_pct": -48.6842,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Horry - Aynor",
@@ -16991,7 +16991,7 @@
       "margin": -311,
       "margin_pct": -64.2562,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Horry - Coastal Lane #2",
@@ -17004,7 +17004,7 @@
       "margin": -156,
       "margin_pct": -27.957,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Horry - Cool Springs",
@@ -17537,7 +17537,7 @@
       "margin": 8,
       "margin_pct": 0.9768,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f4c9c5"
     },
     {
       "county": "Horry - Little River #1",
@@ -17758,7 +17758,7 @@
       "margin": 133,
       "margin_pct": 19.0544,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Horry - North Conway #2",
@@ -17901,7 +17901,7 @@
       "margin": -344,
       "margin_pct": -79.0805,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Horry - Racepath #1",
@@ -17914,7 +17914,7 @@
       "margin": 31,
       "margin_pct": 5.5655,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Horry - Racepath #2",
@@ -17927,7 +17927,7 @@
       "margin": -496,
       "margin_pct": -77.0186,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Horry - Red Bluff",
@@ -17940,7 +17940,7 @@
       "margin": 88,
       "margin_pct": 16.3569,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Horry - Red Hill #1",
@@ -18018,7 +18018,7 @@
       "margin": 26,
       "margin_pct": 3.2911,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Horry - Sea Winds",
@@ -18161,7 +18161,7 @@
       "margin": 40,
       "margin_pct": 7.3665,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Horry - Tilly Swamp",
@@ -18200,7 +18200,7 @@
       "margin": -168,
       "margin_pct": -17.8155,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Horry - West Conway",
@@ -18213,7 +18213,7 @@
       "margin": 54,
       "margin_pct": 16.5644,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Horry - West Loris",
@@ -18226,7 +18226,7 @@
       "margin": -157,
       "margin_pct": -34.6578,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Horry - White Oak",
@@ -18291,7 +18291,7 @@
       "margin": -64,
       "margin_pct": -26.4463,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Jasper - Gillisonville",
@@ -18304,7 +18304,7 @@
       "margin": 5,
       "margin_pct": 1.5152,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Jasper - Grahamville 1",
@@ -18330,7 +18330,7 @@
       "margin": -158,
       "margin_pct": -19.1981,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Jasper - Grays",
@@ -18356,7 +18356,7 @@
       "margin": 72,
       "margin_pct": 10.8434,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Jasper - Hardeeville 2",
@@ -18369,7 +18369,7 @@
       "margin": -114,
       "margin_pct": -26.5116,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Jasper - Levy",
@@ -18382,7 +18382,7 @@
       "margin": -112,
       "margin_pct": -12.5,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Jasper - Okatie 1",
@@ -18395,7 +18395,7 @@
       "margin": 79,
       "margin_pct": 13.5506,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Jasper - Pineland",
@@ -18408,7 +18408,7 @@
       "margin": -193,
       "margin_pct": -61.465,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Jasper - Ridgeland 1",
@@ -18434,7 +18434,7 @@
       "margin": 54,
       "margin_pct": 11.465,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Jasper - Ridgeland 3",
@@ -18473,7 +18473,7 @@
       "margin": -20,
       "margin_pct": -6.3694,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Kershaw - Airport",
@@ -18564,7 +18564,7 @@
       "margin": 6,
       "margin_pct": 0.982,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f4c9c5"
     },
     {
       "county": "Kershaw - Charlotte Thompson",
@@ -18616,7 +18616,7 @@
       "margin": -48,
       "margin_pct": -19.1235,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Kershaw - Cassatt",
@@ -18837,7 +18837,7 @@
       "margin": 110,
       "margin_pct": 16.8196,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Kershaw - Rabon's Crossroads",
@@ -18863,7 +18863,7 @@
       "margin": -226,
       "margin_pct": -58.5492,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Kershaw - Salt Pond",
@@ -18980,7 +18980,7 @@
       "margin": -382,
       "margin_pct": -30.3415,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Lancaster - Douglas",
@@ -18993,7 +18993,7 @@
       "margin": 100,
       "margin_pct": 12.6263,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lancaster - Buford",
@@ -19045,7 +19045,7 @@
       "margin": -2,
       "margin_pct": -0.3096,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#f7f7f7"
     },
     {
       "county": "Lancaster - Gold Hill",
@@ -19071,7 +19071,7 @@
       "margin": -52,
       "margin_pct": -7.8669,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Lancaster - Harrisburg",
@@ -19266,7 +19266,7 @@
       "margin": 62,
       "margin_pct": 11.3971,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lancaster - Six Mile Creek",
@@ -19409,7 +19409,7 @@
       "margin": -107,
       "margin_pct": -16.2861,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Laurens - Cooks",
@@ -19487,7 +19487,7 @@
       "margin": -137,
       "margin_pct": -53.3074,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Laurens - Gray Court",
@@ -19552,7 +19552,7 @@
       "margin": -66,
       "margin_pct": -20.9524,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Laurens - Laurens 6",
@@ -19578,7 +19578,7 @@
       "margin": 35,
       "margin_pct": 9.1146,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Laurens - Laurens 4",
@@ -19591,7 +19591,7 @@
       "margin": -155,
       "margin_pct": -41.779,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Laurens - Laurens 5",
@@ -19630,7 +19630,7 @@
       "margin": -43,
       "margin_pct": -7.804,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Laurens - Maddens",
@@ -19786,7 +19786,7 @@
       "margin": -146,
       "margin_pct": -34.8449,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Lee - Manville",
@@ -19799,7 +19799,7 @@
       "margin": -145,
       "margin_pct": -44.8916,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lee - Bishopville No. 1",
@@ -19812,7 +19812,7 @@
       "margin": -172,
       "margin_pct": -59.7222,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lee - Bishopville No. 2",
@@ -19825,7 +19825,7 @@
       "margin": -208,
       "margin_pct": -65.8228,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lee - Mt. Clio",
@@ -19838,7 +19838,7 @@
       "margin": -101,
       "margin_pct": -61.5854,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lee - Bishopville No. 3",
@@ -19851,7 +19851,7 @@
       "margin": -9,
       "margin_pct": -2.4457,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lee - Cedar Creek",
@@ -19864,7 +19864,7 @@
       "margin": 34,
       "margin_pct": 18.6813,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lee - Bishopville No. 4",
@@ -19877,7 +19877,7 @@
       "margin": -243,
       "margin_pct": -51.7021,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lee - Schrocks Mill/Lucknow",
@@ -19890,7 +19890,7 @@
       "margin": 37,
       "margin_pct": 14.1762,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lee - St. Matthews",
@@ -19916,7 +19916,7 @@
       "margin": -86,
       "margin_pct": -34.8178,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Lee - Elliott",
@@ -19929,7 +19929,7 @@
       "margin": -213,
       "margin_pct": -75.8007,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lee - Lynchburg",
@@ -19942,7 +19942,7 @@
       "margin": -293,
       "margin_pct": -70.2638,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lee - Emergency",
@@ -19955,7 +19955,7 @@
       "margin": -6,
       "margin_pct": -20,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Lee - Hickory Hill",
@@ -19968,7 +19968,7 @@
       "margin": -6,
       "margin_pct": -3.0928,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lee - Ionia",
@@ -19994,7 +19994,7 @@
       "margin": 14,
       "margin_pct": 6.2222,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Lee - Spring Hill",
@@ -20007,7 +20007,7 @@
       "margin": -133,
       "margin_pct": -36.3388,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Lee - South Lynchburg",
@@ -20020,7 +20020,7 @@
       "margin": -97,
       "margin_pct": -45.9716,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lee - Woodrow",
@@ -20033,7 +20033,7 @@
       "margin": -45,
       "margin_pct": -46.875,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lee - Turkey Creek",
@@ -20046,7 +20046,7 @@
       "margin": 12,
       "margin_pct": 11.4286,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lexington - Amicks Ferry",
@@ -20111,7 +20111,7 @@
       "margin": 7,
       "margin_pct": 0.6554,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f4c9c5"
     },
     {
       "county": "Lexington - Beulah Church",
@@ -20202,7 +20202,7 @@
       "margin": 203,
       "margin_pct": 13.1562,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lexington - Cayce Ward No. 1",
@@ -20215,7 +20215,7 @@
       "margin": 137,
       "margin_pct": 19.0014,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lexington - West Columbia No. 1",
@@ -20228,7 +20228,7 @@
       "margin": 58,
       "margin_pct": 14.6465,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lexington - West Columbia No. 3",
@@ -20254,7 +20254,7 @@
       "margin": -574,
       "margin_pct": -40.5081,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lexington - Cayce Ward No. 3",
@@ -20345,7 +20345,7 @@
       "margin": 44,
       "margin_pct": 5.1222,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#fcae91"
     },
     {
       "county": "Lexington - Chapin",
@@ -20553,7 +20553,7 @@
       "margin": 68,
       "margin_pct": 8.1243,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Lexington - Gaston 1",
@@ -20592,7 +20592,7 @@
       "margin": 137,
       "margin_pct": 19.1608,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lexington - Gilbert",
@@ -20631,7 +20631,7 @@
       "margin": -29,
       "margin_pct": -2.9928,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lexington - Hollow Creek",
@@ -21151,7 +21151,7 @@
       "margin": 177,
       "margin_pct": 19.6885,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lexington - Sandy Run",
@@ -21177,7 +21177,7 @@
       "margin": 114,
       "margin_pct": 14.2322,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lexington - Springdale",
@@ -21255,7 +21255,7 @@
       "margin": -197,
       "margin_pct": -55.0279,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Lexington - Westover",
@@ -21294,7 +21294,7 @@
       "margin": -36,
       "margin_pct": -4.6632,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Marion - Britton's Neck",
@@ -21307,7 +21307,7 @@
       "margin": -205,
       "margin_pct": -26.9029,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Marion - Centenary",
@@ -21320,7 +21320,7 @@
       "margin": -184,
       "margin_pct": -27.7108,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Marion - Marion South",
@@ -21333,7 +21333,7 @@
       "margin": -507,
       "margin_pct": -41.3203,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Marion - Marion West",
@@ -21359,7 +21359,7 @@
       "margin": -59,
       "margin_pct": -30.4124,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Marion - Marion No. 1",
@@ -21372,7 +21372,7 @@
       "margin": -126,
       "margin_pct": -23.0769,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Marion - Marion North",
@@ -21385,7 +21385,7 @@
       "margin": 31,
       "margin_pct": 4.2936,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Marion - Marion No. 2",
@@ -21411,7 +21411,7 @@
       "margin": -99,
       "margin_pct": -18.6441,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Marion - Northwest Mullins",
@@ -21424,7 +21424,7 @@
       "margin": -280,
       "margin_pct": -37.9404,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Marion - Southwest Mullins",
@@ -21437,7 +21437,7 @@
       "margin": -93,
       "margin_pct": -12.7397,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Marion - Sellers",
@@ -21450,7 +21450,7 @@
       "margin": -46,
       "margin_pct": -37.0968,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Marion - Northeast Mullins",
@@ -21463,7 +21463,7 @@
       "margin": -130,
       "margin_pct": -14.756,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Marion - Nichols",
@@ -21489,7 +21489,7 @@
       "margin": -131,
       "margin_pct": -31.7961,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Marion - Southeast Mullins",
@@ -21515,7 +21515,7 @@
       "margin": -50,
       "margin_pct": -17.1821,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Marlboro - Adamsville",
@@ -21528,7 +21528,7 @@
       "margin": 32,
       "margin_pct": 19.0476,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Marlboro - Blenheim",
@@ -21554,7 +21554,7 @@
       "margin": -156,
       "margin_pct": -26.3959,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Marlboro - Brownsville",
@@ -21580,7 +21580,7 @@
       "margin": 17,
       "margin_pct": 5.7239,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Marlboro - Quicks X Roads",
@@ -21593,7 +21593,7 @@
       "margin": -21,
       "margin_pct": -5.7377,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Marlboro - North Bennettsville",
@@ -21606,7 +21606,7 @@
       "margin": 74,
       "margin_pct": 10.963,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Marlboro - Tatum",
@@ -21619,7 +21619,7 @@
       "margin": 19,
       "margin_pct": 10.7345,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Marlboro - E Bennettsville",
@@ -21632,7 +21632,7 @@
       "margin": -104,
       "margin_pct": -22.2698,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Marlboro - East McColl",
@@ -21658,7 +21658,7 @@
       "margin": 65,
       "margin_pct": 14.3488,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Marlboro - Red Hill",
@@ -21671,7 +21671,7 @@
       "margin": 52,
       "margin_pct": 12.5301,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Marlboro - West Bennettsville",
@@ -21684,7 +21684,7 @@
       "margin": -113,
       "margin_pct": -27.6961,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Marlboro - South Bennettsville",
@@ -21697,7 +21697,7 @@
       "margin": -200,
       "margin_pct": -66.8896,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Marlboro - Wallace",
@@ -21710,7 +21710,7 @@
       "margin": 74,
       "margin_pct": 12.585,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Mccormick - Bethany",
@@ -21723,7 +21723,7 @@
       "margin": -92,
       "margin_pct": -43.8095,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Mccormick - Clark's Hill",
@@ -21736,7 +21736,7 @@
       "margin": -11,
       "margin_pct": -3.7415,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Mccormick - McCormick No. 1",
@@ -21749,7 +21749,7 @@
       "margin": -61,
       "margin_pct": -13.0621,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Mccormick - McCormick No. 2",
@@ -21762,7 +21762,7 @@
       "margin": -108,
       "margin_pct": -30.4225,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Mccormick - Modoc",
@@ -21801,7 +21801,7 @@
       "margin": -82,
       "margin_pct": -63.0769,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Mccormick - Parksville",
@@ -21827,7 +21827,7 @@
       "margin": -9,
       "margin_pct": -2.3077,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Mccormick - Savannah",
@@ -21853,7 +21853,7 @@
       "margin": -1,
       "margin_pct": -0.9709,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#c7ddf0"
     },
     {
       "county": "Newberry - Beth - Eden",
@@ -21944,7 +21944,7 @@
       "margin": -235,
       "margin_pct": -55.8195,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Newberry - Newberry Ward 5",
@@ -21957,7 +21957,7 @@
       "margin": -222,
       "margin_pct": -71.1538,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Newberry - Johnstone",
@@ -21983,7 +21983,7 @@
       "margin": 91,
       "margin_pct": 18.3838,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Newberry - Kinards-Jalapa",
@@ -22022,7 +22022,7 @@
       "margin": -23,
       "margin_pct": -47.9167,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Newberry - Mt. Bethel-Garmany",
@@ -22035,7 +22035,7 @@
       "margin": -8,
       "margin_pct": -1.4159,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Newberry - Newberry Ward 1",
@@ -22048,7 +22048,7 @@
       "margin": -6,
       "margin_pct": -3.1414,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Newberry - Newberry Ward 2",
@@ -22074,7 +22074,7 @@
       "margin": 7,
       "margin_pct": 1.7032,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Newberry - Newberry Ward 4",
@@ -22087,7 +22087,7 @@
       "margin": -144,
       "margin_pct": -60.251,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Newberry - Oakland",
@@ -22100,7 +22100,7 @@
       "margin": -153,
       "margin_pct": -46.789,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Newberry - O'Neal",
@@ -22646,7 +22646,7 @@
       "margin": -90,
       "margin_pct": -27.3556,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Orangeburg - Bolentown",
@@ -22659,7 +22659,7 @@
       "margin": 95,
       "margin_pct": 14.0533,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Orangeburg - Bowman 1",
@@ -22672,7 +22672,7 @@
       "margin": -250,
       "margin_pct": -37.9363,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Orangeburg - Bowman 2",
@@ -22685,7 +22685,7 @@
       "margin": -28,
       "margin_pct": -6.4073,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Orangeburg - Branchville 1",
@@ -22698,7 +22698,7 @@
       "margin": 104,
       "margin_pct": 18.5383,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Orangeburg - Branchville 2",
@@ -22724,7 +22724,7 @@
       "margin": -436,
       "margin_pct": -88.6179,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Cope",
@@ -22737,7 +22737,7 @@
       "margin": 59,
       "margin_pct": 15.7333,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Orangeburg - Cordova 1",
@@ -22750,7 +22750,7 @@
       "margin": 98,
       "margin_pct": 13.0841,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Orangeburg - Cordova 2",
@@ -22763,7 +22763,7 @@
       "margin": -111,
       "margin_pct": -15.1639,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Orangeburg - Edisto",
@@ -22789,7 +22789,7 @@
       "margin": 46,
       "margin_pct": 10.0437,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Orangeburg - Elloree 2",
@@ -22802,7 +22802,7 @@
       "margin": -193,
       "margin_pct": -53.168,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Eutawville 1",
@@ -22828,7 +22828,7 @@
       "margin": -369,
       "margin_pct": -48.8742,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Four Holes",
@@ -22854,7 +22854,7 @@
       "margin": -38,
       "margin_pct": -4.333,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Orangeburg - Holly Hill 2",
@@ -22867,7 +22867,7 @@
       "margin": -540,
       "margin_pct": -64.0569,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Jamison",
@@ -22880,7 +22880,7 @@
       "margin": -259,
       "margin_pct": -33.5492,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Orangeburg - Limestone 1",
@@ -22893,7 +22893,7 @@
       "margin": -354,
       "margin_pct": -36.1593,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Orangeburg - Limestone 2",
@@ -22906,7 +22906,7 @@
       "margin": -85,
       "margin_pct": -18.2403,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Orangeburg - Suburban 7",
@@ -22945,7 +22945,7 @@
       "margin": -531,
       "margin_pct": -94.3162,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - North 1",
@@ -22958,7 +22958,7 @@
       "margin": -26,
       "margin_pct": -4.2276,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Orangeburg - North 2",
@@ -22971,7 +22971,7 @@
       "margin": 70,
       "margin_pct": 10.9034,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Orangeburg - Norway",
@@ -22984,7 +22984,7 @@
       "margin": -164,
       "margin_pct": -24.5877,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Orangeburg - Orangeburg Ward 1",
@@ -22997,7 +22997,7 @@
       "margin": -35,
       "margin_pct": -10.8359,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Orangeburg - Orangeburg Ward 10",
@@ -23010,7 +23010,7 @@
       "margin": -31,
       "margin_pct": -8.9337,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Orangeburg - Orangeburg Ward 2",
@@ -23023,7 +23023,7 @@
       "margin": -197,
       "margin_pct": -85.2814,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Orangeburg Ward 3",
@@ -23036,7 +23036,7 @@
       "margin": -378,
       "margin_pct": -86.3014,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Orangeburg Ward 4",
@@ -23049,7 +23049,7 @@
       "margin": -554,
       "margin_pct": -87.5197,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Orangeburg Ward 5",
@@ -23062,7 +23062,7 @@
       "margin": -159,
       "margin_pct": -77.1845,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Orangeburg Ward 6",
@@ -23075,7 +23075,7 @@
       "margin": -124,
       "margin_pct": -38.1538,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Orangeburg - Orangeburg Ward 8",
@@ -23088,7 +23088,7 @@
       "margin": 24,
       "margin_pct": 8.4211,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Orangeburg - Orangeburg Ward 9",
@@ -23101,7 +23101,7 @@
       "margin": -87,
       "margin_pct": -34.3874,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Orangeburg - Orangeburg Ward 7",
@@ -23114,7 +23114,7 @@
       "margin": 11,
       "margin_pct": 3.2836,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Orangeburg - Pinehill",
@@ -23127,7 +23127,7 @@
       "margin": -75,
       "margin_pct": -13.369,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Orangeburg - Providence",
@@ -23140,7 +23140,7 @@
       "margin": -223,
       "margin_pct": -37.5421,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Orangeburg - Rowesville",
@@ -23153,7 +23153,7 @@
       "margin": -56,
       "margin_pct": -17.1779,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Orangeburg - Santee 1",
@@ -23179,7 +23179,7 @@
       "margin": -533,
       "margin_pct": -88.3914,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Springfield",
@@ -23192,7 +23192,7 @@
       "margin": -10,
       "margin_pct": -1.642,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Orangeburg - Suburban 1",
@@ -23205,7 +23205,7 @@
       "margin": -240,
       "margin_pct": -90.2256,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Suburban 2",
@@ -23218,7 +23218,7 @@
       "margin": -245,
       "margin_pct": -91.0781,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Suburban 3",
@@ -23231,7 +23231,7 @@
       "margin": -426,
       "margin_pct": -72.6962,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Suburban 4",
@@ -23244,7 +23244,7 @@
       "margin": -77,
       "margin_pct": -35.1598,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Orangeburg - Suburban 5",
@@ -23257,7 +23257,7 @@
       "margin": -319,
       "margin_pct": -56.7616,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Suburban 6",
@@ -23270,7 +23270,7 @@
       "margin": -45,
       "margin_pct": -10.4167,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Orangeburg - Suburban 8",
@@ -23283,7 +23283,7 @@
       "margin": -1,
       "margin_pct": -0.2597,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#f7f7f7"
     },
     {
       "county": "Orangeburg - Suburban 9",
@@ -23296,7 +23296,7 @@
       "margin": -358,
       "margin_pct": -58.4013,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Vance",
@@ -23309,7 +23309,7 @@
       "margin": -279,
       "margin_pct": -43.4579,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Orangeburg - Whittaker",
@@ -23322,7 +23322,7 @@
       "margin": -348,
       "margin_pct": -72.956,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Pickens - Abel",
@@ -23335,7 +23335,7 @@
       "margin": 27,
       "margin_pct": 5.567,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Pickens - Albert R. Lewis",
@@ -23569,7 +23569,7 @@
       "margin": 28,
       "margin_pct": 5.3333,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#fcae91"
     },
     {
       "county": "Pickens - Georges Creek",
@@ -24011,7 +24011,7 @@
       "margin": 122,
       "margin_pct": 17.0868,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Pickens - Tri County",
@@ -24128,7 +24128,7 @@
       "margin": 114,
       "margin_pct": 16.3558,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Ardincaple",
@@ -24141,7 +24141,7 @@
       "margin": -182,
       "margin_pct": -85.0467,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ballentine 1",
@@ -24180,7 +24180,7 @@
       "margin": -275,
       "margin_pct": -67.0732,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Bluff",
@@ -24193,7 +24193,7 @@
       "margin": -710,
       "margin_pct": -84.4233,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Blythewood 1",
@@ -24232,7 +24232,7 @@
       "margin": 190,
       "margin_pct": 17.6744,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Bookman",
@@ -24245,7 +24245,7 @@
       "margin": -16,
       "margin_pct": -1.2422,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Richland - Brandon 1",
@@ -24258,7 +24258,7 @@
       "margin": -244,
       "margin_pct": -29.8654,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Richland - Brandon 2",
@@ -24271,7 +24271,7 @@
       "margin": -331,
       "margin_pct": -37.7423,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - Briarwood",
@@ -24284,7 +24284,7 @@
       "margin": -349,
       "margin_pct": -32.6473,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - Bridge Creek",
@@ -24297,7 +24297,7 @@
       "margin": -298,
       "margin_pct": -32.6754,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - Ridge View 2",
@@ -24310,7 +24310,7 @@
       "margin": -344,
       "margin_pct": -30.3084,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - Caughman Road",
@@ -24323,7 +24323,7 @@
       "margin": -206,
       "margin_pct": -27.7628,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Richland - College Place",
@@ -24336,7 +24336,7 @@
       "margin": -524,
       "margin_pct": -81.2403,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Cooper",
@@ -24375,7 +24375,7 @@
       "margin": -4,
       "margin_pct": -0.692,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#c7ddf0"
     },
     {
       "county": "Richland - Monticello",
@@ -24388,7 +24388,7 @@
       "margin": -52,
       "margin_pct": -6.2954,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Richland - Dentsville",
@@ -24401,7 +24401,7 @@
       "margin": -579,
       "margin_pct": -73.0139,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Dutch Fork 1",
@@ -24466,7 +24466,7 @@
       "margin": -431,
       "margin_pct": -75.2182,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Edgewood",
@@ -24479,7 +24479,7 @@
       "margin": -612,
       "margin_pct": -84.1816,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Emergency",
@@ -24505,7 +24505,7 @@
       "margin": 64,
       "margin_pct": 6.3809,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Richland - Fairlawn",
@@ -24518,7 +24518,7 @@
       "margin": -486,
       "margin_pct": -43.4316,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Meadowlake",
@@ -24531,7 +24531,7 @@
       "margin": -704,
       "margin_pct": -85.8537,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Fairwold",
@@ -24544,7 +24544,7 @@
       "margin": -313,
       "margin_pct": -86.2259,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Greenview",
@@ -24557,7 +24557,7 @@
       "margin": -652,
       "margin_pct": -88.7075,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Friarsgate 1",
@@ -24570,7 +24570,7 @@
       "margin": 28,
       "margin_pct": 3.3453,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Richland - Friarsgate 2",
@@ -24583,7 +24583,7 @@
       "margin": 144,
       "margin_pct": 19.917,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Gadsden",
@@ -24596,7 +24596,7 @@
       "margin": -442,
       "margin_pct": -75.5556,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Garners",
@@ -24609,7 +24609,7 @@
       "margin": -74,
       "margin_pct": -18.5,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Gregg Park",
@@ -24622,7 +24622,7 @@
       "margin": 15,
       "margin_pct": 1.7564,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Richland - Hampton",
@@ -24635,7 +24635,7 @@
       "margin": -73,
       "margin_pct": -9.0796,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Richland - Harbison 1",
@@ -24648,7 +24648,7 @@
       "margin": -151,
       "margin_pct": -15.3925,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Harbison 2",
@@ -24661,7 +24661,7 @@
       "margin": -56,
       "margin_pct": -9.0909,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Richland - Hopkins 1",
@@ -24674,7 +24674,7 @@
       "margin": -347,
       "margin_pct": -67.2481,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Hopkins 2",
@@ -24687,7 +24687,7 @@
       "margin": -321,
       "margin_pct": -58.8991,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Horrell Hill",
@@ -24700,7 +24700,7 @@
       "margin": 32,
       "margin_pct": 3.3473,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Richland - Hunting Creek",
@@ -24726,7 +24726,7 @@
       "margin": -390,
       "margin_pct": -60.559,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Keels 2",
@@ -24739,7 +24739,7 @@
       "margin": -353,
       "margin_pct": -65.2495,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Keenan",
@@ -24752,7 +24752,7 @@
       "margin": -133,
       "margin_pct": -17.3629,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Kelly Mill",
@@ -24765,7 +24765,7 @@
       "margin": 63,
       "margin_pct": 6.9922,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Richland - Killian",
@@ -24778,7 +24778,7 @@
       "margin": -103,
       "margin_pct": -11.1111,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Kingswood",
@@ -24791,7 +24791,7 @@
       "margin": -716,
       "margin_pct": -57.0973,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Lake Carolina",
@@ -24804,7 +24804,7 @@
       "margin": 217,
       "margin_pct": 16.4519,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Lincolnshire",
@@ -24817,7 +24817,7 @@
       "margin": -767,
       "margin_pct": -83.1887,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Longcreek",
@@ -24843,7 +24843,7 @@
       "margin": -458,
       "margin_pct": -57.1072,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Lykesland",
@@ -24856,7 +24856,7 @@
       "margin": -149,
       "margin_pct": -18.6951,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Mallet Hill",
@@ -24869,7 +24869,7 @@
       "margin": -159,
       "margin_pct": -14.5738,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Pontiac 1",
@@ -24882,7 +24882,7 @@
       "margin": 109,
       "margin_pct": 10.7389,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - McEntire",
@@ -24895,7 +24895,7 @@
       "margin": 6,
       "margin_pct": 1.6713,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Richland - Meadowfield",
@@ -24921,7 +24921,7 @@
       "margin": -542,
       "margin_pct": -51.619,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Mill Creek",
@@ -24934,7 +24934,7 @@
       "margin": -187,
       "margin_pct": -35.283,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - North Forest Acres",
@@ -24947,7 +24947,7 @@
       "margin": 94,
       "margin_pct": 14.4615,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Ward 6",
@@ -24960,7 +24960,7 @@
       "margin": 52,
       "margin_pct": 7.5802,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Richland - North Springs 1",
@@ -24973,7 +24973,7 @@
       "margin": 7,
       "margin_pct": 1.2456,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Richland - North Springs 2",
@@ -24986,7 +24986,7 @@
       "margin": 94,
       "margin_pct": 8.1739,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Richland - North Springs 3",
@@ -24999,7 +24999,7 @@
       "margin": -400,
       "margin_pct": -43.2432,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Spring Valley West",
@@ -25012,7 +25012,7 @@
       "margin": -452,
       "margin_pct": -40.4293,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Oak Pointe 1",
@@ -25051,7 +25051,7 @@
       "margin": 76,
       "margin_pct": 13.4039,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Oakwood",
@@ -25090,7 +25090,7 @@
       "margin": 42,
       "margin_pct": 6.4815,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Richland - Olympia",
@@ -25103,7 +25103,7 @@
       "margin": -190,
       "margin_pct": -23.0024,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Richland - Parkridge 1",
@@ -25116,7 +25116,7 @@
       "margin": 40,
       "margin_pct": 9.6852,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Richland - Riverwalk",
@@ -25129,7 +25129,7 @@
       "margin": -55,
       "margin_pct": -4.4319,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Richland - Parkridge 2",
@@ -25142,7 +25142,7 @@
       "margin": -20,
       "margin_pct": -4.7281,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Richland - Parkway 1",
@@ -25155,7 +25155,7 @@
       "margin": -450,
       "margin_pct": -41.8216,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Parkway 3",
@@ -25168,7 +25168,7 @@
       "margin": -423,
       "margin_pct": -56.4753,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Parkway 2",
@@ -25181,7 +25181,7 @@
       "margin": -261,
       "margin_pct": -26.2575,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Richland - Ridge View 1",
@@ -25194,7 +25194,7 @@
       "margin": -246,
       "margin_pct": -27.3637,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Richland - Pennington 1",
@@ -25233,7 +25233,7 @@
       "margin": -447,
       "margin_pct": -63.1356,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Pine Lakes 1",
@@ -25246,7 +25246,7 @@
       "margin": -296,
       "margin_pct": -67.5799,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Pine Lakes 2",
@@ -25259,7 +25259,7 @@
       "margin": -361,
       "margin_pct": -64.9281,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Pinewood",
@@ -25272,7 +25272,7 @@
       "margin": -354,
       "margin_pct": -51.0823,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Polo Road",
@@ -25285,7 +25285,7 @@
       "margin": -253,
       "margin_pct": -25.4783,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Richland - Pontiac 2",
@@ -25311,7 +25311,7 @@
       "margin": -349,
       "margin_pct": -47.483,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Rice Creek 2",
@@ -25324,7 +25324,7 @@
       "margin": -382,
       "margin_pct": -35.936,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - Ridgewood",
@@ -25337,7 +25337,7 @@
       "margin": -275,
       "margin_pct": -85.1393,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Riverside",
@@ -25350,7 +25350,7 @@
       "margin": -170,
       "margin_pct": -31.8949,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - Skyland",
@@ -25363,7 +25363,7 @@
       "margin": -120,
       "margin_pct": -23.0326,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Richland - Westminster",
@@ -25376,7 +25376,7 @@
       "margin": -309,
       "margin_pct": -42.562,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Riversprings 1",
@@ -25428,7 +25428,7 @@
       "margin": -57,
       "margin_pct": -15.5313,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Sandlapper",
@@ -25441,7 +25441,7 @@
       "margin": -413,
       "margin_pct": -35.8507,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - Satchelford",
@@ -25467,7 +25467,7 @@
       "margin": -183,
       "margin_pct": -32.4468,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - South Beltline",
@@ -25480,7 +25480,7 @@
       "margin": -126,
       "margin_pct": -22.1831,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Richland - Woodlands",
@@ -25532,7 +25532,7 @@
       "margin": 120,
       "margin_pct": 10.7143,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Springville 1",
@@ -25571,7 +25571,7 @@
       "margin": -76,
       "margin_pct": -14.1264,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Valhalla",
@@ -25584,7 +25584,7 @@
       "margin": 152,
       "margin_pct": 14.5038,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Valley State Park",
@@ -25597,7 +25597,7 @@
       "margin": -602,
       "margin_pct": -51.3652,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Walden",
@@ -25610,7 +25610,7 @@
       "margin": -254,
       "margin_pct": -58.5253,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 1",
@@ -25623,7 +25623,7 @@
       "margin": -16,
       "margin_pct": -3.1496,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Richland - Ward 10",
@@ -25636,7 +25636,7 @@
       "margin": 88,
       "margin_pct": 12.2734,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Ward 11",
@@ -25649,7 +25649,7 @@
       "margin": -112,
       "margin_pct": -18.4514,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Ward 12",
@@ -25662,7 +25662,7 @@
       "margin": 83,
       "margin_pct": 11.1111,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Ward 13",
@@ -25675,7 +25675,7 @@
       "margin": 21,
       "margin_pct": 1.9755,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Richland - Ward 14",
@@ -25688,7 +25688,7 @@
       "margin": 121,
       "margin_pct": 14.1686,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Richland - Ward 15",
@@ -25740,7 +25740,7 @@
       "margin": -349,
       "margin_pct": -59.5563,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 19",
@@ -25753,7 +25753,7 @@
       "margin": -496,
       "margin_pct": -89.0485,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 2",
@@ -25766,7 +25766,7 @@
       "margin": -139,
       "margin_pct": -45.2769,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 20",
@@ -25779,7 +25779,7 @@
       "margin": -332,
       "margin_pct": -38.1609,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - Ward 4",
@@ -25792,7 +25792,7 @@
       "margin": -89,
       "margin_pct": -12.6062,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Ward 21",
@@ -25805,7 +25805,7 @@
       "margin": -576,
       "margin_pct": -81.9346,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 22",
@@ -25818,7 +25818,7 @@
       "margin": -566,
       "margin_pct": -81.4388,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 23",
@@ -25831,7 +25831,7 @@
       "margin": -14,
       "margin_pct": -2.6365,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Richland - Ward 24",
@@ -25883,7 +25883,7 @@
       "margin": -418,
       "margin_pct": -70.0168,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 3",
@@ -25896,7 +25896,7 @@
       "margin": -93,
       "margin_pct": -11.8622,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Richland - Ward 30",
@@ -25909,7 +25909,7 @@
       "margin": -6,
       "margin_pct": -1.4184,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Richland - Ward 31",
@@ -25922,7 +25922,7 @@
       "margin": -334,
       "margin_pct": -82.4691,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 32",
@@ -25935,7 +25935,7 @@
       "margin": -337,
       "margin_pct": -82.598,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 33",
@@ -25948,7 +25948,7 @@
       "margin": -150,
       "margin_pct": -33.4076,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Richland - Ward 34",
@@ -25961,7 +25961,7 @@
       "margin": 41,
       "margin_pct": 7.441,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Richland - Ward 5",
@@ -25974,7 +25974,7 @@
       "margin": 45,
       "margin_pct": 9.9119,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Richland - Ward 7",
@@ -25987,7 +25987,7 @@
       "margin": -409,
       "margin_pct": -88.1466,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 8",
@@ -26000,7 +26000,7 @@
       "margin": -359,
       "margin_pct": -87.7751,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Ward 9",
@@ -26013,7 +26013,7 @@
       "margin": -316,
       "margin_pct": -77.451,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Webber",
@@ -26026,7 +26026,7 @@
       "margin": -130,
       "margin_pct": -25.4403,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Richland - Whitewell",
@@ -26039,7 +26039,7 @@
       "margin": -489,
       "margin_pct": -63.9216,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Richland - Wildewood",
@@ -26065,7 +26065,7 @@
       "margin": -361,
       "margin_pct": -34.4137,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Saluda - Centennial",
@@ -26117,7 +26117,7 @@
       "margin": -2,
       "margin_pct": -40,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Saluda - Fruit Hill",
@@ -26130,7 +26130,7 @@
       "margin": 15,
       "margin_pct": 2.2388,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Saluda - Higgins-Zoar",
@@ -26143,7 +26143,7 @@
       "margin": 53,
       "margin_pct": 15.0142,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Saluda - Hollywood",
@@ -26195,7 +26195,7 @@
       "margin": 29,
       "margin_pct": 7.4359,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Saluda - Richland",
@@ -26221,7 +26221,7 @@
       "margin": -11,
       "margin_pct": -2.3158,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Saluda - Saluda No. 1",
@@ -26234,7 +26234,7 @@
       "margin": -184,
       "margin_pct": -28.5714,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Saluda - Saluda No. 2",
@@ -26286,7 +26286,7 @@
       "margin": 37,
       "margin_pct": 8.7059,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Spartanburg - Converse",
@@ -26299,7 +26299,7 @@
       "margin": 55,
       "margin_pct": 17.9153,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Spartanburg - Beech Springs Intermediate",
@@ -26338,7 +26338,7 @@
       "margin": -96,
       "margin_pct": -15.7119,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Spartanburg - Bethany Wesleyan",
@@ -26481,7 +26481,7 @@
       "margin": -479,
       "margin_pct": -80.7757,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Spartanburg - Canaan",
@@ -26546,7 +26546,7 @@
       "margin": -344,
       "margin_pct": -58.4041,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Spartanburg - Peach Blossom",
@@ -26624,7 +26624,7 @@
       "margin": -350,
       "margin_pct": -63.5209,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Spartanburg - Broome High School",
@@ -26676,7 +26676,7 @@
       "margin": -83,
       "margin_pct": -11.3388,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Spartanburg - Palmetto",
@@ -26715,7 +26715,7 @@
       "margin": 25,
       "margin_pct": 4.1322,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Spartanburg - Cross Anchor Fire Station",
@@ -26741,7 +26741,7 @@
       "margin": 63,
       "margin_pct": 9.9057,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Spartanburg - Daniel Morgan Technology Center",
@@ -26767,7 +26767,7 @@
       "margin": 65,
       "margin_pct": 12.2642,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Spartanburg - Duncan United Methodist",
@@ -26806,7 +26806,7 @@
       "margin": 141,
       "margin_pct": 13.783,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Spartanburg - Eastside Baptist",
@@ -26832,7 +26832,7 @@
       "margin": -305,
       "margin_pct": -81.7694,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Spartanburg - Emergency",
@@ -26858,7 +26858,7 @@
       "margin": 5,
       "margin_pct": 13.1579,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Spartanburg - Emergency 3",
@@ -26871,7 +26871,7 @@
       "margin": -1,
       "margin_pct": -33.3333,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Spartanburg - Emergency 4",
@@ -27014,7 +27014,7 @@
       "margin": -10,
       "margin_pct": -1.626,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Spartanburg - Hendrix Elementary",
@@ -27066,7 +27066,7 @@
       "margin": -111,
       "margin_pct": -13.0742,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Spartanburg - Jesse Bobo Elementary",
@@ -27079,7 +27079,7 @@
       "margin": -304,
       "margin_pct": -37.9052,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Spartanburg - Jesse Boyd Elementary",
@@ -27092,7 +27092,7 @@
       "margin": 54,
       "margin_pct": 8.2067,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "Spartanburg - Lake Bowen Baptist",
@@ -27235,7 +27235,7 @@
       "margin": -325,
       "margin_pct": -61.4367,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Spartanburg - Airport",
@@ -27248,7 +27248,7 @@
       "margin": -12,
       "margin_pct": -3.2,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Spartanburg - Oakland Elementary",
@@ -27287,7 +27287,7 @@
       "margin": -420,
       "margin_pct": -55.9254,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Spartanburg - Pauline Glenn Springs Elementary",
@@ -27339,7 +27339,7 @@
       "margin": -208,
       "margin_pct": -29.8851,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Spartanburg - R.D. Anderson Vocational",
@@ -27469,7 +27469,7 @@
       "margin": 220,
       "margin_pct": 17.8282,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Spartanburg - Beacon",
@@ -27482,7 +27482,7 @@
       "margin": -223,
       "margin_pct": -47.2458,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Spartanburg - McCracken Middle School",
@@ -27521,7 +27521,7 @@
       "margin": 54,
       "margin_pct": 11.4894,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Spartanburg - New Prospect",
@@ -27664,7 +27664,7 @@
       "margin": 7,
       "margin_pct": 0.8037,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f4c9c5"
     },
     {
       "county": "Spartanburg - Two Mile Creek",
@@ -27716,7 +27716,7 @@
       "margin": -269,
       "margin_pct": -91.1864,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Birnie",
@@ -27729,7 +27729,7 @@
       "margin": -329,
       "margin_pct": -75.4587,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Wilder",
@@ -27742,7 +27742,7 @@
       "margin": -292,
       "margin_pct": -77.4536,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Savage-Glover",
@@ -27755,7 +27755,7 @@
       "margin": -203,
       "margin_pct": -89.0351,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Burns-Downs",
@@ -27794,7 +27794,7 @@
       "margin": -368,
       "margin_pct": -63.8889,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Palmetto Park",
@@ -27807,7 +27807,7 @@
       "margin": 21,
       "margin_pct": 4.6154,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Sumter - Swan Lake",
@@ -27846,7 +27846,7 @@
       "margin": -46,
       "margin_pct": -6.8452,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Sumter - Causeway Branch 2",
@@ -27911,7 +27911,7 @@
       "margin": -72,
       "margin_pct": -23.0769,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Sumter - Shaw",
@@ -27937,7 +27937,7 @@
       "margin": 132,
       "margin_pct": 17.6707,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Sumter - Crosswell",
@@ -27950,7 +27950,7 @@
       "margin": -274,
       "margin_pct": -48.4099,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Morris College",
@@ -27963,7 +27963,7 @@
       "margin": -306,
       "margin_pct": -74.6341,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Loring",
@@ -27976,7 +27976,7 @@
       "margin": -220,
       "margin_pct": -61.2813,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Mulberry",
@@ -27989,7 +27989,7 @@
       "margin": -137,
       "margin_pct": -35.4005,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Sumter - Dalzell 1",
@@ -28015,7 +28015,7 @@
       "margin": 68,
       "margin_pct": 14.5299,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Sumter - Ebenezer 1",
@@ -28028,7 +28028,7 @@
       "margin": 1,
       "margin_pct": 0.1621,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#f7f7f7"
     },
     {
       "county": "Sumter - Thomas Sumter",
@@ -28041,7 +28041,7 @@
       "margin": -146,
       "margin_pct": -34.1121,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Sumter - Ebenezer 2",
@@ -28054,7 +28054,7 @@
       "margin": 74,
       "margin_pct": 11.5806,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Sumter - Delaine",
@@ -28067,7 +28067,7 @@
       "margin": -322,
       "margin_pct": -50.6289,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Emergency 1",
@@ -28080,7 +28080,7 @@
       "margin": -5,
       "margin_pct": -9.0909,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Sumter - Furman",
@@ -28106,7 +28106,7 @@
       "margin": 25,
       "margin_pct": 3.0488,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Sumter - Privateer",
@@ -28158,7 +28158,7 @@
       "margin": -91,
       "margin_pct": -47.1503,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Hillcrest",
@@ -28171,7 +28171,7 @@
       "margin": 0,
       "margin_pct": 0,
       "winner": "T",
-      "color": "#f0f0f0"
+      "color": "#f7f7f7"
     },
     {
       "county": "Sumter - Rembert",
@@ -28184,7 +28184,7 @@
       "margin": -530,
       "margin_pct": -63.7019,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Oakland Plant 1",
@@ -28210,7 +28210,7 @@
       "margin": -142,
       "margin_pct": -61.2069,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Lemira",
@@ -28223,7 +28223,7 @@
       "margin": -337,
       "margin_pct": -61.4964,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Turkey Creek",
@@ -28236,7 +28236,7 @@
       "margin": 11,
       "margin_pct": 2.011,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "Sumter - Magnolia-Harmony",
@@ -28249,7 +28249,7 @@
       "margin": -181,
       "margin_pct": -67.2862,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Manchester Forest",
@@ -28262,7 +28262,7 @@
       "margin": 72,
       "margin_pct": 10.4348,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Sumter - Mayesville",
@@ -28275,7 +28275,7 @@
       "margin": -190,
       "margin_pct": -58.104,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Mayewood",
@@ -28327,7 +28327,7 @@
       "margin": 51,
       "margin_pct": 16.4516,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Sumter - Spectrum",
@@ -28340,7 +28340,7 @@
       "margin": -113,
       "margin_pct": -26.969,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Sumter - Oakland Plant 2",
@@ -28392,7 +28392,7 @@
       "margin": -2,
       "margin_pct": -0.3766,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#f7f7f7"
     },
     {
       "county": "Sumter - Salem",
@@ -28405,7 +28405,7 @@
       "margin": -140,
       "margin_pct": -63.6364,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Salterstown",
@@ -28431,7 +28431,7 @@
       "margin": -283,
       "margin_pct": -92.1824,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - South Red Bay",
@@ -28444,7 +28444,7 @@
       "margin": -323,
       "margin_pct": -81.3602,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Sumter - Sunset",
@@ -28470,7 +28470,7 @@
       "margin": -93,
       "margin_pct": -13.6966,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Union - Adamsburg",
@@ -28496,7 +28496,7 @@
       "margin": -36,
       "margin_pct": -14.876,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Union - Bonham",
@@ -28535,7 +28535,7 @@
       "margin": -189,
       "margin_pct": -65.8537,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Union - Cross Keys",
@@ -28652,7 +28652,7 @@
       "margin": -61,
       "margin_pct": -13.2609,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Union - Union, Ward 1, Box 1",
@@ -28678,7 +28678,7 @@
       "margin": -85,
       "margin_pct": -15.5109,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Union - Union, Ward 2",
@@ -28691,7 +28691,7 @@
       "margin": -96,
       "margin_pct": -21.2389,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Union - Union, Ward 3",
@@ -28704,7 +28704,7 @@
       "margin": -72,
       "margin_pct": -21.9512,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Union - Union, Ward 4, Box 1",
@@ -28730,7 +28730,7 @@
       "margin": -51,
       "margin_pct": -35.6643,
       "winner": "D",
-      "color": "#2171b5"
+      "color": "#08519c"
     },
     {
       "county": "Union - West Springs",
@@ -28756,7 +28756,7 @@
       "margin": 0,
       "margin_pct": 0,
       "winner": "T",
-      "color": "#f0f0f0"
+      "color": "#f7f7f7"
     },
     {
       "county": "Williamsburg - Bloomingvale",
@@ -28769,7 +28769,7 @@
       "margin": -115,
       "margin_pct": -23.374,
       "winner": "D",
-      "color": "#4292c6"
+      "color": "#2876b5"
     },
     {
       "county": "Williamsburg - Cades",
@@ -28782,7 +28782,7 @@
       "margin": -46,
       "margin_pct": -17.7606,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Williamsburg - Cedar Swamp",
@@ -28795,7 +28795,7 @@
       "margin": 32,
       "margin_pct": 18.3908,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Williamsburg - Central",
@@ -28808,7 +28808,7 @@
       "margin": -79,
       "margin_pct": -16.8803,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Williamsburg - Earles",
@@ -28834,7 +28834,7 @@
       "margin": -42,
       "margin_pct": -67.7419,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Greeleyville",
@@ -28847,7 +28847,7 @@
       "margin": -342,
       "margin_pct": -50.6667,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Harmony",
@@ -28886,7 +28886,7 @@
       "margin": -129,
       "margin_pct": -16.4541,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Williamsburg - Henry-Poplar Hill",
@@ -28899,7 +28899,7 @@
       "margin": 36,
       "margin_pct": 10.8434,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Williamsburg - Indiantown",
@@ -28912,7 +28912,7 @@
       "margin": -404,
       "margin_pct": -56.8214,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Kingstree No. 1",
@@ -28925,7 +28925,7 @@
       "margin": 187,
       "margin_pct": 13.7703,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Williamsburg - Kingstree No. 2",
@@ -28938,7 +28938,7 @@
       "margin": -266,
       "margin_pct": -79.403,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Kingstree No. 3",
@@ -28951,7 +28951,7 @@
       "margin": -593,
       "margin_pct": -73.7562,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Kingstree No. 4",
@@ -28964,7 +28964,7 @@
       "margin": -251,
       "margin_pct": -47.5379,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Lane",
@@ -28977,7 +28977,7 @@
       "margin": -358,
       "margin_pct": -77.1552,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Morrisville",
@@ -28990,7 +28990,7 @@
       "margin": -124,
       "margin_pct": -89.2086,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Mount Vernon",
@@ -29003,7 +29003,7 @@
       "margin": -31,
       "margin_pct": -13.4783,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Williamsburg - Muddy Creek",
@@ -29029,7 +29029,7 @@
       "margin": -197,
       "margin_pct": -61.3707,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Pergamos",
@@ -29068,7 +29068,7 @@
       "margin": -323,
       "margin_pct": -59.2661,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Sandy Bay",
@@ -29094,7 +29094,7 @@
       "margin": -80,
       "margin_pct": -57.554,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "Williamsburg - Suttons",
@@ -29120,7 +29120,7 @@
       "margin": -258,
       "margin_pct": -64.1791,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "York - Adnah",
@@ -29172,7 +29172,7 @@
       "margin": -3,
       "margin_pct": -0.1963,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#f7f7f7"
     },
     {
       "county": "York - Celanese",
@@ -29185,7 +29185,7 @@
       "margin": 0,
       "margin_pct": 0,
       "winner": "T",
-      "color": "#f0f0f0"
+      "color": "#f7f7f7"
     },
     {
       "county": "York - Springdale",
@@ -29198,7 +29198,7 @@
       "margin": -35,
       "margin_pct": -5.6726,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "York - Baxter",
@@ -29432,7 +29432,7 @@
       "margin": -629,
       "margin_pct": -64.9793,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "York - Fairgrounds",
@@ -29445,7 +29445,7 @@
       "margin": -445,
       "margin_pct": -62.7645,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "York - Ferry Branch",
@@ -29536,7 +29536,7 @@
       "margin": 73,
       "margin_pct": 9.0012,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "York - Fort Mill No. 5",
@@ -29640,7 +29640,7 @@
       "margin": -60,
       "margin_pct": -10.6572,
       "winner": "D",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "York - Hollis Lakes",
@@ -29783,7 +29783,7 @@
       "margin": 108,
       "margin_pct": 16.9811,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "York - McConnells",
@@ -29835,7 +29835,7 @@
       "margin": 174,
       "margin_pct": 13.0533,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "York - Nation Ford",
@@ -29900,7 +29900,7 @@
       "margin": -40,
       "margin_pct": -7.0922,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "York - Northwestern",
@@ -29952,7 +29952,7 @@
       "margin": 60,
       "margin_pct": 5.655,
       "winner": "R",
-      "color": "#fc8a6a"
+      "color": "#f7634b"
     },
     {
       "county": "York - Old Pointe",
@@ -30082,7 +30082,7 @@
       "margin": -486,
       "margin_pct": -90.8411,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "York - Rock Hill No. 3",
@@ -30095,7 +30095,7 @@
       "margin": -660,
       "margin_pct": -73.8255,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "York - Rock Hill No. 4",
@@ -30108,7 +30108,7 @@
       "margin": -4,
       "margin_pct": -0.4848,
       "winner": "D",
-      "color": "#c6dbef"
+      "color": "#f7f7f7"
     },
     {
       "county": "York - Rock Hill No. 5",
@@ -30121,7 +30121,7 @@
       "margin": 85,
       "margin_pct": 11.502,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "York - Rock Hill No. 6",
@@ -30134,7 +30134,7 @@
       "margin": -327,
       "margin_pct": -55.802,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "York - Rock Hill No. 7",
@@ -30147,7 +30147,7 @@
       "margin": 16,
       "margin_pct": 1.4884,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "York - Rock Hill No. 8",
@@ -30160,7 +30160,7 @@
       "margin": -327,
       "margin_pct": -77.4882,
       "winner": "D",
-      "color": "#08519c"
+      "color": "#08306b"
     },
     {
       "county": "York - Roosevelt",
@@ -30173,7 +30173,7 @@
       "margin": 121,
       "margin_pct": 16.5981,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "York - Rosewood",
@@ -30186,7 +30186,7 @@
       "margin": 58,
       "margin_pct": 3.7565,
       "winner": "R",
-      "color": "#fcbba1"
+      "color": "#fcae91"
     },
     {
       "county": "York - Sharon",
@@ -30381,7 +30381,7 @@
       "margin": -59,
       "margin_pct": -8.1604,
       "winner": "D",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "York - York No. 2",
@@ -30394,7 +30394,7 @@
       "margin": 158,
       "margin_pct": 14.5622,
       "winner": "R",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     }
   ]
 }

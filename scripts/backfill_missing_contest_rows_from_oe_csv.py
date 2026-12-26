@@ -7,6 +7,11 @@ import re
 from collections import defaultdict
 from precinct_crosswalk import load_crosswalk_mappings
 
+if __package__:
+    from .margin_palette import margin_color
+else:
+    from margin_palette import margin_color
+
 
 OFFICE_MAP = {
     "president": {"president"},
@@ -23,33 +28,6 @@ OFFICE_MAP = {
 def norm(value: str) -> str:
     cleaned = re.sub(r"[^A-Za-z0-9 .\-]", "", str(value or ""))
     return re.sub(r"\s+", " ", cleaned).strip().upper()
-
-
-def margin_color(signed_pct: float) -> str:
-    if abs(signed_pct) < 0.001:
-        return "#f0f0f0"
-    party = "R" if signed_pct > 0 else "D"
-    absp = abs(signed_pct)
-    colors = [
-        (40, "R", "#67000d"),
-        (30, "R", "#a50f15"),
-        (20, "R", "#cb181d"),
-        (10, "R", "#ef3b2c"),
-        (5, "R", "#fc8a6a"),
-        (0, "R", "#fcbba1"),
-        (0, "T", "#f0f0f0"),
-        (0, "D", "#c6dbef"),
-        (5, "D", "#9ecae1"),
-        (10, "D", "#6baed6"),
-        (20, "D", "#4292c6"),
-        (30, "D", "#2171b5"),
-        (40, "D", "#08519c"),
-        (999, "D", "#08306b"),
-    ]
-    for thresh, p, color in colors:
-        if p == party and absp >= thresh:
-            return color
-    return "#f0f0f0"
 
 
 def find_year_csv(base: str, year: int) -> str:
